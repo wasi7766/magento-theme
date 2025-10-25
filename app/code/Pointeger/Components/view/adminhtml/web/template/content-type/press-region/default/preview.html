@@ -1,0 +1,80 @@
+<!-- preview.html -->
+<div attr="data.main.attributes"
+     ko-style="data.main.style"
+     class="pagebuilder-press-region"
+     css="data.main.css"
+     event="{ mouseover: onMouseOver, mouseout: onMouseOut }, mouseoverBubble: false">
+
+        <div class="press-region-wrapper" data-content="true">
+            <div if="data.container.css"
+                 attr="data.container.attributes"
+                 ko-style="data.container.style"
+                 css="data.container.css"
+                 class="press-container">
+            <render args="getOptions().template" ></render>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="quote-svg">
+                <path d="M6.42983 11.5869C5.91476 11.5869 5.40032 11.6511 5.14374 11.7796C5.71611 9.4893 7.88592 6.92054 9.92711 5.81101C9.93157 5.8091 9.93475 5.80592 9.93857 5.80401C9.95385 5.79574 9.96913 5.7843 9.98378 5.77603L9.98187 5.77476C10.2079 5.65395 10.3671 5.42378 10.3671 5.14974C10.3671 4.90303 10.2346 4.69639 10.0455 4.56731L10.0615 4.55205L7.38994 2.86709L7.38167 2.87409C7.26133 2.78316 7.11872 2.72021 6.95636 2.72021C6.83921 2.72021 6.73353 2.75455 6.63548 2.80414L6.62211 2.79206C2.63649 5.61644 0 9.91722 0 14.733C0 18.9054 2.70016 21.2802 5.72057 21.2802C8.48503 21.2802 10.8 18.9696 10.8 16.2082C10.8006 13.4486 8.87277 11.5869 6.42983 11.5869Z" fill="#B3B3B3"/>
+                <path d="M19.6298 11.5869C19.1148 11.5869 18.6003 11.6511 18.3437 11.7796C18.9161 9.4893 21.0859 6.92054 23.1271 5.81101C23.1316 5.8091 23.1348 5.80592 23.1386 5.80401C23.1539 5.79574 23.1691 5.7843 23.1838 5.77603L23.1819 5.77476C23.4079 5.65395 23.5671 5.42378 23.5671 5.14974C23.5671 4.90303 23.4346 4.69639 23.2455 4.56731L23.2615 4.55205L20.5899 2.86709L20.5817 2.87409C20.4613 2.78316 20.3187 2.72021 20.1564 2.72021C20.0392 2.72021 19.9335 2.75455 19.8355 2.80414L19.8221 2.79206C15.8365 5.61644 13.2 9.91722 13.2 14.733C13.2 18.9054 15.9002 21.2802 18.9206 21.2802C21.685 21.2802 24 18.9696 24 16.2082C24.0006 13.4486 22.0728 11.5869 19.6298 11.5869Z" fill="#B3B3B3"/>
+            </svg>
+            <div class="press-region swiper">
+                <div class="swiper-wrapper">
+                    <div class="press-region-section swiper-slide">
+                        <p if="data.quote_text_1.html"
+                           class="quote-text" data-element="quote_text_1" html="data.quote_text_1.html"
+                           data-bind="liveEdit: { field: 'quote_text_1' }"></p>
+                    </div>
+                    <div class="press-region-section swiper-slide">
+                        <p if="data.quote_text_2.html"
+                           class="quote-text" data-element="quote_text_2" html="data.quote_text_2.html"
+                           data-bind="liveEdit: { field: 'quote_text_2' }"></p>
+                    </div>
+                    <div class="press-region-section swiper-slide">
+                        <p if="data.quote_text_3.html"
+                           class="quote-text" data-element="quote_text_3" html="data.quote_text_3.html"
+                           data-bind="liveEdit: { field: 'quote_text_3' }"></p>
+                    </div>
+                </div>
+                <div class="pagination-logos swiper2">
+                    <div class="swiper-wrapper">
+                        <picture if="data.logo_image_1.attributes().src" class="press-logo swiper-slide">
+                            <source media="(min-width:480px)"
+                                    data-element="logo_image_1"
+                                    data-bind="attr: { srcset: data.logo_image_1.attributes().src, src: data.logo_image_1.attributes().src, alt: data.logo_image_1.attributes().alt }">
+                            <img attr="data.logo_image_1.attributes">
+                        </picture>
+                        <picture if="data.logo_image_2.attributes().src" class="press-logo swiper-slide">
+                            <source media="(min-width:480px)"
+                                    data-element="logo_image_2"
+                                    data-bind="attr: { srcset: data.logo_image_2.attributes().src, src: data.logo_image_2.attributes().src, alt: data.logo_image_2.attributes().alt }">
+                            <img attr="data.logo_image_2.attributes">
+                        </picture>
+                        <picture if="data.logo_image_3.attributes().src" class="press-logo swiper-slide">
+                            <source media="(min-width:480px)"
+                                    data-element="logo_image_3"
+                                    data-bind="attr: { srcset: data.logo_image_3.attributes().src, src: data.logo_image_3.attributes().src, alt: data.logo_image_3.attributes().alt }">
+                            <img attr="data.logo_image_3.attributes">
+                        </picture>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+
+                <div class="swiper-button-prev">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+                        <circle cx="24" cy="24" r="24" fill="white"/>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="10" height="16" viewBox="0 0 10 16" fill="none" x="19" y="16">
+                            <path d="M9 1L2 8L9 15" stroke="black" stroke-width="2"/>
+                        </svg>
+                    </svg>
+                </div>
+                <div class="swiper-button-next">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+                        <circle cx="24" cy="24" r="24" fill="white"/>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="10" height="16" viewBox="0 0 10 16" fill="none" x="19" y="16">
+                            <path d="M1 15L8 8L1 1" stroke="black" stroke-width="2"/>
+                        </svg>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

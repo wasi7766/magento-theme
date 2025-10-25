@@ -1,0 +1,106 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @author Amasty Team
+ * @copyright Copyright (c) Amasty (https://www.amasty.com)
+ * @package Improved Layered Navigation by Amasty - Filter Analytics for Magento 2 (System)
+ */-->
+
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\CatalogGraphQl\Model\Resolver\Products">
+        <plugin name="Amasty_ShopbyFilterAnalytics::GraphQlProductsQuery" type="Amasty\ShopbyFilterAnalytics\Plugin\CatalogGraphQl\Model\Resolver\Products\CollectFilterData"/>
+    </type>
+
+    <type name="Magento\CatalogGraphQl\Model\Resolver\Category\Products">
+        <plugin name="Amasty_ShopbyFilterAnalytics::GraphQlCategoryQuery" type="Amasty\ShopbyFilterAnalytics\Plugin\CatalogGraphQl\Model\Resolver\Category\Products\CollectFilterData"/>
+    </type>
+
+    <type name="Amasty\ShopbyFilterAnalytics\Plugin\CatalogGraphQl\Model\Resolver\Products\CollectFilterData">
+        <arguments>
+            <argument name="filterDataCollectors" xsi:type="array">
+                <item name="category"
+                      xsi:type="object">Amasty\ShopbyFilterAnalytics\Model\CollectGraphQlCategoryFilterData</item>
+                <item name="search"
+                      xsi:type="object">Amasty\ShopbyFilterAnalytics\Model\CollectGraphQlSearchFilterData</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="Amasty\ShopbyFilterAnalytics\Plugin\CatalogGraphQl\Model\Resolver\Category\Products\CollectFilterData">
+        <arguments>
+            <argument name="collectGraphQlFilterData"
+                      xsi:type="object">Amasty\ShopbyFilterAnalytics\Model\CollectGraphQlCategoryFilterData</argument>
+        </arguments>
+    </type>
+
+    <virtualType name="categoryFilterList" type="Amasty\Shopby\Model\Layer\FilterList">
+        <arguments>
+            <argument name="filterableAttributes"
+                      xsi:type="object">Amasty\Shopby\Model\Layer\Category\FilterableAttributeList</argument>
+            <argument name="filters" xsi:type="array">
+                <item name="attribute" xsi:type="string">Amasty\Shopby\Model\Layer\Filter\Attribute</item>
+                <item name="price" xsi:type="string">Amasty\Shopby\Model\Layer\Filter\Price</item>
+                <item name="decimal" xsi:type="string">Amasty\Shopby\Model\Layer\Filter\Decimal</item>
+                <item name="category" xsi:type="string">Amasty\Shopby\Model\Layer\Filter\Category</item>
+            </argument>
+        </arguments>
+    </virtualType>
+
+    <virtualType name="searchFilterList" type="Amasty\Shopby\Model\Layer\FilterList">
+        <arguments>
+            <argument name="filterableAttributes"
+                      xsi:type="object">Magento\Catalog\Model\Layer\Search\FilterableAttributeList</argument>
+            <argument name="filters" xsi:type="array">
+                <item name="attribute" xsi:type="string">Amasty\Shopby\Model\Layer\Filter\Attribute</item>
+                <item name="price" xsi:type="string">Amasty\Shopby\Model\Layer\Filter\Price</item>
+                <item name="decimal" xsi:type="string">Amasty\Shopby\Model\Layer\Filter\Decimal</item>
+                <item name="category" xsi:type="string">Amasty\Shopby\Model\Layer\Filter\Category</item>
+            </argument>
+        </arguments>
+    </virtualType>
+
+    <virtualType name="Amasty\ShopbyFilterAnalytics\Model\Filter\GetCategoryFiltersForAnalytics"
+                 type="Amasty\ShopbyFilterAnalytics\Model\Filter\GetFiltersForAnalytics">
+        <arguments>
+            <argument name="filterList" xsi:type="object">categoryFilterList</argument>
+        </arguments>
+    </virtualType>
+
+    <virtualType name="Amasty\ShopbyFilterAnalytics\Model\Filter\GetSearchFiltersForAnalytics"
+                 type="Amasty\ShopbyFilterAnalytics\Model\Filter\GetFiltersForAnalytics">
+        <arguments>
+            <argument name="filterList" xsi:type="object">searchFilterList</argument>
+        </arguments>
+    </virtualType>
+
+    <virtualType name="Amasty\ShopbyFilterAnalytics\Model\Filter\CollectUsedOptionsForCategoryFilters"
+                 type="Amasty\ShopbyFilterAnalytics\Model\Filter\CollectUsedOptions">
+        <arguments>
+            <argument name="getFilters"
+                      xsi:type="object">Amasty\ShopbyFilterAnalytics\Model\Filter\GetCategoryFiltersForAnalytics</argument>
+        </arguments>
+    </virtualType>
+
+    <virtualType name="Amasty\ShopbyFilterAnalytics\Model\Filter\CollectUsedOptionsForSearchFilters"
+                 type="Amasty\ShopbyFilterAnalytics\Model\Filter\CollectUsedOptions">
+        <arguments>
+            <argument name="getFilters"
+                      xsi:type="object">Amasty\ShopbyFilterAnalytics\Model\Filter\GetSearchFiltersForAnalytics</argument>
+        </arguments>
+    </virtualType>
+
+    <virtualType name="Amasty\ShopbyFilterAnalytics\Model\CollectGraphQlCategoryFilterData"
+                 type="Amasty\ShopbyFilterAnalytics\Model\CollectGraphQlFilterData">
+        <arguments>
+            <argument name="collectUsedOptions"
+                      xsi:type="object">Amasty\ShopbyFilterAnalytics\Model\Filter\CollectUsedOptionsForCategoryFilters</argument>
+        </arguments>
+    </virtualType>
+
+    <virtualType name="Amasty\ShopbyFilterAnalytics\Model\CollectGraphQlSearchFilterData"
+                 type="Amasty\ShopbyFilterAnalytics\Model\CollectGraphQlFilterData">
+        <arguments>
+            <argument name="collectUsedOptions"
+                      xsi:type="object">Amasty\ShopbyFilterAnalytics\Model\Filter\CollectUsedOptionsForSearchFilters</argument>
+        </arguments>
+    </virtualType>
+</config>

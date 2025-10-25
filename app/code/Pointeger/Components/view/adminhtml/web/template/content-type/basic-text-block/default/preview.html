@@ -1,0 +1,28 @@
+<!-- preview.html -->
+<div attr="data.main.attributes"
+     ko-style="data.main.style"
+     class="pagebuilder-basic-text-block"
+     css="data.main.css"
+     event="{ mouseover: onMouseOver, mouseout: onMouseOut }, mouseoverBubble: false">
+    <render args="getOptions().template" ></render>
+    <div class="basic-text-block-wrapper" data-content="true">
+        <div if="data.title_text.html" class="basic-text-block-title-container">
+            <h2 class="basic-text-block-title"
+                html="data.title_text.html"
+                data-element="title_text"
+                data-bind="liveEdit: { field: 'title_text' }"></h2>
+        </div>
+        <div class="basic-text-block-paragraph-container">
+            <p class="basic-text-block-paragraph"
+               html="data.paragraph_text.html"
+               data-element="paragraph_text"
+               data-bind="liveEdit: { field: 'paragraph_text' }"></p>
+        </div>
+        <div class="basic-text-block-button-container" if="data.button_data.html">
+            <a data-element="button_data"
+               html="data.button_data.html"
+               css="data.button_data.css"
+               attr="data.button_data.attributes"></a>
+        </div>
+    </div>
+</div>

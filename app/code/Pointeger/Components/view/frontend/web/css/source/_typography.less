@@ -1,0 +1,264 @@
+//----------
+//APPLY THIS TO H1
+//----------
+.typography-hero(@type: large, @colour: @colour-black-100-headlines) {
+
+    // Common styles for both "large" and "small"
+    color: @colour;
+
+    font-style: normal;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 140%;
+
+    // "jj-large" styles
+    & when (@type = jj-large) {
+        font-size: 28px;
+        letter-spacing: 0.18em;
+        font-weight: 600;
+    }
+
+    // "large" styles
+    & when (@type = large) {
+        font-size: 28px;
+        letter-spacing: 3.36px;
+    }
+
+    // "jj-small" styles
+    & when (@type = jj-small) {
+        font-size: 18px;
+        letter-spacing: 0.18em;
+        font-weight: 600;
+    }
+
+    // "small" styles
+    & when (@type = small) {
+        font-size: 18px;
+        letter-spacing: 2.16px;
+    }
+}
+
+.typography-lead-copy(@type: large, @colour: @colour-black-100-headlines) {
+
+    // Common styles for both "large" and "small"
+    color: @colour;
+
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+
+    // "large" styles
+    & when (@type = large) {
+        font-size: 16px;
+        letter-spacing: 0.16px;
+    }
+
+    // "small" styles
+    & when (@type = small) {
+        font-size: 14px;
+        letter-spacing: 0.13px;
+    }
+}
+
+//----------
+//APPLY THIS TO H2
+//----------
+.typography-h1(@type: large, @colour: @colour-black-100-headlines) {
+
+    // Common styles for both "large" and "small"
+    color: @colour;
+
+    font-style: normal;
+    font-weight: 600;
+    line-height: 140%;
+    text-transform: uppercase;
+
+    // "jj-large" styles
+    & when (@type = jj-large) {
+        font-size: 18px;
+        letter-spacing: 0.18em;
+        font-weight: 600;
+    }
+
+    // "large" styles
+    & when (@type = large) {
+        font-size: 18px;
+        letter-spacing: 2.16px;
+    }
+
+    // "jj-small" styles
+    & when (@type = jj-small) {
+        font-size: 14px;
+        letter-spacing: 0.18em;
+        font-weight: 600;
+    }
+
+    // "small" styles
+    & when (@type = small) {
+        font-size: 14px;
+        letter-spacing: 1.68px;
+    }
+}
+
+//----------
+//APPLY THIS TO H3
+//----------
+.typography-h2(@type: large, @colour: @colour-black-100-headlines) {
+
+    // Common styles for both "large" and "small"
+    color: @colour;
+
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    text-transform: uppercase;
+
+    // "jj-large" styles
+    & when (@type = jj-large) {
+        font-size: 14px;
+        letter-spacing: 0.18em;
+    }
+
+    // "large" styles
+    & when (@type = large) {
+        font-size: 14px;
+        letter-spacing: 1.33px;
+    }
+
+    // "jj-small" styles
+    & when (@type = jj-small) {
+        font-size: 13px;
+        letter-spacing: 0.18em;
+    }
+
+    // "small" styles
+    & when (@type = small) {
+        font-size: 13px;
+        letter-spacing: 1.235px;
+    }
+}
+
+.typography-body(@type: large, @colour: @colour-black-100-headlines) {
+
+    // Common styles for both "large" and "small"
+    color: @colour;
+
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+
+    // "large" styles
+    & when (@type = large) {
+        font-size: 14px;
+        letter-spacing: 0.14px;
+    }
+
+    // "small" styles
+    & when (@type = small) {
+        font-size: 13px;
+        letter-spacing: 0.13px;
+    }
+}
+
+.typography-label(@type: large, @colour: @colour-black-100-headlines) {
+
+    // Common styles for both "large" and "small"
+    color: @colour;
+
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+
+    // "large" styles
+    & when (@type = large) {
+        font-size: 14px;
+        letter-spacing: 0.14px;
+    }
+
+    & when (@type = medium) {
+        font-size: 12px;
+        letter-spacing: 0.12px;
+    }
+
+    // "small" styles
+    & when (@type = small) {
+        font-size: 8px;
+        letter-spacing: 0.08px;
+    }
+}
+
+.typography-link(@type: large, @colour: @colour-black-100-headlines) {
+
+    // Common styles for both "large" and "small"
+    color: @colour;
+
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    text-decoration-line: underline;
+    text-transform: uppercase;
+
+    // "large" styles
+    & when (@type = large) {
+        font-size: 14px;
+        letter-spacing: 1.4px;
+    }
+
+    // "small" styles
+    & when (@type = small) {
+        font-size: 13px;
+        letter-spacing: 1.3px;
+    }
+}
+
+.typography-button(@type: large, @colour: @colour-black-100-headlines) {
+
+    // Common styles for both "large" and "small"
+    color: @colour;
+
+    font-style: normal;
+    font-weight: 600;
+    line-height: 140%;
+    text-transform: uppercase;
+
+    // "large" styles
+    & when (@type = large) {
+        font-size: 14px;
+        letter-spacing: 1.33px;
+    }
+
+    // "jj" styles
+    & when (@type = jj) {
+        font-size: 13px;
+        letter-spacing: 0.18em;
+        font-weight: 600;
+    }
+
+    // "small" styles
+    & when (@type = small) {
+        font-size: 12px;
+        letter-spacing: 1.14px;
+    }
+}
+
+.typography-variant(@type: large, @colour: @colour-black-100-headlines) {
+
+    // Common styles for both "large" and "small"
+    color: @colour;
+
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+
+    // "large" styles
+    & when (@type = large) {
+        font-size: 12px;
+        letter-spacing: 0.12px;
+    }
+
+    // "small" styles
+    & when (@type = small) {
+        font-size: 11px;
+        letter-spacing: 0.11px;
+    }
+}

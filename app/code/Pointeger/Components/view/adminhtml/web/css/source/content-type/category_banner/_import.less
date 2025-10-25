@@ -1,0 +1,188 @@
+//
+//  Backend preview styles
+//  _____________________________________________
+
+@import "../../_core_colours.less";
+@import "../../_typography.less";
+& when (@media-common = true) {
+
+    .pagebuilder-category-banner {
+        position: relative;
+    }
+
+    .pagebuilder-content-type {
+        .g-badge {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: @colour-white-100;
+            padding: 8px;
+            .typography-button(small);
+            line-height: 1;
+        }
+
+        .jj-typography {
+            .g-badge {
+                .typography-button(jj);
+                line-height: 1;
+            }
+        }
+
+        .category-banner {
+            max-width: 1920px;
+            display: flex;
+            gap: 24px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .category-section {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: end;
+            text-decoration: none;
+
+            opacity: 1;
+            -webkit-transition: .1s ease-in-out;
+            transition: .1s ease-in-out;
+
+
+            .category {
+                &-bg {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+
+                    source,
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+
+                    &.video {
+                        object-fit: cover;
+
+                        .video-src-hidden {
+                            display: none;
+                        }
+                    }
+                }
+
+                &-title {
+                    position: relative;
+                    margin: 0 0 2px;
+                }
+
+                &-lead {
+                    position: relative;
+                    margin: 0 0 16px;
+                    text-align: center;
+                }
+            }
+        }
+    }
+
+    //
+    //  Desktop
+    //  _____________________________________________
+
+    @media only screen and (min-width: @screen__xs) {
+
+        .pagebuilder-content-type {
+            .category-banner {
+                flex-direction: row;
+            }
+
+            .category-section {
+                flex: 1;
+                height: 630px;
+
+                &:hover {
+                    opacity: .8;
+                }
+
+                .category {
+                    &-bg{
+                        img {
+                            height: 525px;
+                        }
+                        &.video {
+                            height: 525px;
+                        }
+                    }
+
+                    &-title {
+                        .typography-h1(large);
+                        max-width: 455px;
+                    }
+
+                    &-lead {
+                        .typography-body(large, @colour-black-60-body);
+                        max-width: 455px;
+                    }
+                }
+            }
+        }
+
+        .category-banner.jj-typography {
+            .category {
+                &-title {
+                    .typography-h1(jj-large);
+                }
+            }
+        }
+    }
+
+    //
+    //  Mobile
+    //  _____________________________________________
+
+    @media only screen and (max-width: @screen__xs) {
+
+        .pagebuilder-content-type {
+            .category-banner {
+                flex-direction: column;
+            }
+
+            .category-section {
+                height: 317px;
+
+                .category {
+                    &-bg {
+                        img {
+                            height: 225px;
+                        }
+                        &.video {
+                            height: 225px;
+                        }
+                    }
+
+                    &-title {
+                        .typography-h1(small);
+                        max-width: 343px;
+                        padding: 0 16px;
+                    }
+
+                    &-lead {
+                        .typography-body(small, @colour-black-60-body);
+                        max-width: 343px;
+                        padding: 0 16px;
+                    }
+                }
+            }
+        }
+
+        .category-banner.jj-typography {
+            .category {
+                &-title {
+                    .typography-h1(jj-small);
+                }
+            }
+        }
+    }
+}

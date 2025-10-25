@@ -1,0 +1,26 @@
+{
+    "name": "amasty/module-shopby-premium",
+    "description": "Improved Layered Navigation Premium by Amasty",
+    "require": {
+        "php": ">=7.3.0",
+        "amasty/base": ">=1.20.0",
+        "amasty/ajax-scroll": ">=1.6.2",
+        "amasty/shopby": ">=4.0.2",
+        "amasty/custom_product_sorting": ">=1.1.5",
+        "amasty/module-shop-by-quick-config": ">=1.1.6",
+        "amasty/shopby-filter-analytics": "*"
+    },
+    "type": "magento2-module",
+    "version": "3.1.1",
+    "license": [
+        "proprietary"
+    ],
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Amasty\\ShopbyPremium\\": ""
+        }
+    }
+}

@@ -1,0 +1,115 @@
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+use Magento\CatalogWidget\Block\Product\ProductsList;
+use Magento\Framework\App\Action\Action;
+
+// phpcs:disable Magento2.Templates.ThisInTemplate
+
+/** @var ProductsList $block */
+$sliderHelper = $this->helper(Pointeger\Components\Helper\SliderHelper::class);
+?>
+<div class="builder-product-slider">
+    <h2 class="slider-title"></h2>
+    <div class="filter-menu">
+        <div class="swiper-menu">
+            <div class="swiper-wrapper">
+                <div class="filter-menu-item-1 filter-menu-item selected"
+                     data-store="<?= /* @noEscape */ $block->getStoreId()?>"
+                     data-conditions="<?= /* @noEscape */ $block->getData('conditions_encoded')?>"
+                     data-count="<?= /* @noEscape */ $block->getProductsCount()?>"
+                     data-sortorder="<?= /* @noEscape */ $block->getData('sort_order_base') ?: $block->getData('sort_order') ?>"></div>
+                <div class="filter-menu-item-2 filter-menu-item"
+                     data-store="<?= /* @noEscape */ $block->getStoreId()?>"
+                     data-conditions="<?= /* @noEscape */ $block->getData('conditions_encoded')?>"
+                     data-count="<?= /* @noEscape */ $block->getProductsCount()?>"
+                     data-sortorder="<?= /* @noEscape */ $block->getData('sort_order_base') ?: $block->getData('sort_order') ?>"></div>
+                <div class="filter-menu-item-3 filter-menu-item"
+                     data-store="<?= /* @noEscape */ $block->getStoreId()?>"
+                     data-conditions="<?= /* @noEscape */ $block->getData('conditions_encoded')?>"
+                     data-count="<?= /* @noEscape */ $block->getProductsCount()?>"
+                     data-sortorder="<?= /* @noEscape */ $block->getData('sort_order_base') ?: $block->getData('sort_order') ?>"></div>
+                <div class="filter-menu-item-4 filter-menu-item"
+                     data-store="<?= /* @noEscape */ $block->getStoreId()?>"
+                     data-conditions="<?= /* @noEscape */ $block->getData('conditions_encoded')?>"
+                     data-count="<?= /* @noEscape */ $block->getProductsCount()?>"
+                     data-sortorder="<?= /* @noEscape */ $block->getData('sort_order_base') ?: $block->getData('sort_order') ?>"></div>
+                <div class="filter-menu-item-5 filter-menu-item"
+                     data-store="<?= /* @noEscape */ $block->getStoreId()?>"
+                     data-conditions="<?= /* @noEscape */ $block->getData('conditions_encoded')?>"
+                     data-count="<?= /* @noEscape */ $block->getProductsCount()?>"
+                     data-sortorder="<?= /* @noEscape */ $block->getData('sort_order_base') ?: $block->getData('sort_order') ?>"></div>
+            </div>
+        </div>
+    </div>
+    <?php if ($exist = ($block->getProductCollection() && $block->getProductCollection()->getSize())): ?>
+        <?php
+        $items = $block->getProductCollection()->getItems();
+
+        $showWishlist = true;
+        $showCompare = true;
+        $showCart = true;
+        $templateType = \Magento\Catalog\Block\Product\ReviewRendererInterface::SHORT_VIEW;
+        ?>
+        <div class="swiper">
+            <ol class="product-slider-items swiper-wrapper">
+                <?php $iterator = 1; ?>
+                <?php foreach ($items as $_item): ?>
+                    <div class="product-item swiper-slide">
+                        <div class="item-actions">
+                            <a href="<?= $block->escapeUrl($block->getProductUrl($_item)) ?>">
+                                <img src="<?= $block->escapeHtml($sliderHelper->getProductImgUrl($_item)) ?>"
+                                     alt="<?= $block->escapeHtml($_item->getName()) ?>" />
+                            </a>
+                            <a href="#"
+                               class="towishlist"
+                               title="<?= $block->escapeHtmlAttr(__('Add to Wish List')) ?>"
+                               aria-label="<?= $block->escapeHtmlAttr(__('Add to Wish List')) ?>"
+                               data-post='<?= /* @noEscape */ $block->getAddToWishlistParams($_item) ?>'
+                               data-action="add-to-wishlist"
+                               role="button">
+                                <i class="icon-heart"></i>
+                            </a>
+                            <?php if ($_item->getCa_product_label_personalised() == 1): ?>
+                                <span class="icon-personalise"></span>
+                            <?php endif; ?>
+                            <?php if (!empty($_item->getCa_product_label_text())): ?>
+                                <span class="g-badge">
+                                            <?= $block->escapeHtml($_item->getCa_product_label_text()) ?>
+                                        </span>
+                            <?php endif; ?>
+                        </div>
+                        <div class="information">
+                            <div class="item-details">
+                                <a class="item-name"
+                                   href="<?= $block->escapeHtml($block->getProductUrl($_item)) ?>">
+                                    <?= $block->escapeHtml($_item->getName()) ?>
+                                </a>
+                                <?= /* @noEscape */ $sliderHelper->getProductPrice($_item, $block) ?>
+                                <?php
+                                $getSwatchCountContent = $sliderHelper->getSwatchCountContent($_item);
+                                ?>
+                                <?php if ($getSwatchCountContent): ?>
+                                    <p class="listing-swatches-as-text listing-attribute count">
+                                        <?= $block->escapeHtml($getSwatchCountContent) ?>
+                                    </p>
+                                <?php else: ?>
+                                    <p class="listing-swatches-as-text listing-attribute colour">
+                                        <?= $block->escapeHtml($_item->getCaSwatchLabel() ?: $_item->getCaColour()) ?>
+                                    </p>
+                                <?php endif;?>
+                            </div>
+                        </div>
+                    </div>
+                <?php endforeach ?>
+                <!-- If we need navigation buttons -->
+            </ol>
+            <span class="swiper-arrow swiper-prev-custom"><i class="icon-chevron-left-thin"></i></span>
+            <span class="swiper-arrow swiper-next-custom"><i class="icon-chevron-right-thin"></i></span>
+        </div>
+        <div class="product-slider-button"><a></a></div>
+    <?php endif;?>
+</div>

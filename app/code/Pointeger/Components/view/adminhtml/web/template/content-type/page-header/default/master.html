@@ -1,0 +1,32 @@
+<!-- master.html -->
+<div attr="data.main.attributes" ko-style="data.main.style" css="data.main.css">
+    <div class="page-header-wrapper" data-content="true">
+        <div class="hidden" data-element="media_area" attr="data.media_area.attributes"></div>
+        <div if="data.media_area_video.html" class="media-area">
+            <video data-bind="attr: { poster: data.media_area.attributes().src }"
+                   preload="metadata" loop muted autoplay playsinline>
+                <div class="video-src-hidden" data-element="media_area_video" html="data.media_area_video.html"></div>
+                <source type="video/mp4"
+                        data-bind= "attr: { 'src': data.media_area_video.html }">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div ifnot="data.media_area_video.html" class="media-area">
+            <picture if="data.media_area.attributes().src">
+                <source media="(min-width:480px)"
+                        data-bind="attr: { srcset: data.media_area.attributes().src,
+                         src: data.media_area.attributes().src,
+                         alt: data.media_area.attributes().alt }">
+                <img attr="data.media_area_mobile.attributes">
+            </picture>
+        </div>
+        <div class="content">
+            <h1 if="data.h1_title.html" data-element="h1_title" html="data.h1_title.html"></h1>
+            <p if="data.text_area.html" data-element="text_area" html="data.text_area.html"></p>
+            <div class="button-container" if="data.button_data.html">
+                <a data-element="button_data" html="data.button_data.html"
+                   css="data.button_data.css" attr="data.button_data.attributes"></a>
+            </div>
+        </div>
+    </div>
+</div>

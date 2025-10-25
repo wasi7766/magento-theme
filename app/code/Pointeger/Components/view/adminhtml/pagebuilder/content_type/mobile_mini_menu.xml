@@ -1,0 +1,314 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
+    <type name="pointeger_mobileminimenu"
+          label="Mobile Mini Menu"
+          menu_section="jj_components"
+          component="Magento_PageBuilder/js/content-type"
+          preview_component="Pointeger_Components/js/content-type/mobile-mini-menu/preview"
+          master_component="Magento_PageBuilder/js/content-type/master"
+          form="pagebuilder_mobile_mini_menu_form"
+          sortOrder="26"
+          translate="label">
+        <children default_policy="deny"/>
+        <appearances>
+            <appearance name="labels-only"
+                        default="true"
+                        preview_template="Pointeger_Components/content-type/mobile-mini-menu/labels-only/preview"
+                        master_template="Pointeger_Components/content-type/mobile-mini-menu/labels-only/master"
+                        reader="Magento_PageBuilder/js/master-format/read/configurable">
+                <elements>
+                    <element name="main">
+                        <style name="text_align" source="text_align"/>
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="background_color" source="background_color"/>
+                        <style name="background_image" source="background_image" converter="Magento_PageBuilder/js/converter/style/background-image" preview_converter="Magento_PageBuilder/js/converter/style/preview/background-image"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <style name="margins" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/margins" converter="Magento_PageBuilder/js/converter/style/margins"/>
+                        <style name="padding" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/paddings" converter="Magento_PageBuilder/js/converter/style/paddings"/>
+                        <style name="display" source="display" converter="Magento_PageBuilder/js/converter/style/display" preview_converter="Magento_PageBuilder/js/converter/style/preview/display"/>
+                        <attribute name="name" source="data-content-type"/>
+                        <attribute name="appearance" source="data-appearance"/>
+                        <attribute name="jj_styling_mobile_mini_menu" source="data-jj-mobile-mini-menu"/>
+                        <css name="css_classes"/>
+                    </element>
+                    <element name="title_text">
+                        <html name="title_text" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="label_1">
+                        <html name="label_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_1" source="href"/>
+                    </element>
+                    <element name="label_2">
+                        <html name="label_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_2" source="href"/>
+                    </element>
+                    <element name="label_3">
+                        <html name="label_3" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_3" source="href"/>
+                    </element>
+                    <element name="label_4">
+                        <html name="label_4" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_4" source="href"/>
+                    </element>
+                    <element name="label_5">
+                        <html name="label_5" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_5" source="href"/>
+                    </element>
+                    <element name="label_6">
+                        <html name="label_6" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_6" source="href"/>
+                    </element>
+                    <element name="label_7">
+                        <html name="label_7" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_7" source="href"/>
+                    </element>
+                    <element name="label_8">
+                        <html name="label_8" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_8" source="href"/>
+                    </element>
+                </elements>
+            </appearance>
+            <appearance name="labels-images"
+                        preview_template="Pointeger_Components/content-type/mobile-mini-menu/labels-images/preview"
+                        master_template="Pointeger_Components/content-type/mobile-mini-menu/labels-images/master"
+                        reader="Magento_PageBuilder/js/master-format/read/configurable">
+                <elements>
+                    <element name="main">
+                        <style name="text_align" source="text_align"/>
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="background_color" source="background_color"/>
+                        <style name="background_image" source="background_image" converter="Magento_PageBuilder/js/converter/style/background-image" preview_converter="Magento_PageBuilder/js/converter/style/preview/background-image"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <style name="margins" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/margins" converter="Magento_PageBuilder/js/converter/style/margins"/>
+                        <style name="padding" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/paddings" converter="Magento_PageBuilder/js/converter/style/paddings"/>
+                        <style name="display" source="display" converter="Magento_PageBuilder/js/converter/style/display" preview_converter="Magento_PageBuilder/js/converter/style/preview/display"/>
+                        <attribute name="name" source="data-content-type"/>
+                        <attribute name="appearance" source="data-appearance"/>
+                        <attribute name="jj_styling_mobile_mini_menu" source="data-jj-mobile-mini-menu"/>
+                        <css name="css_classes"/>
+                    </element>
+                    <element name="title_text">
+                        <html name="title_text" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="label_1">
+                        <html name="label_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_1" source="href"/>
+                    </element>
+                    <element name="image_1">
+                        <attribute name="image_1" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_1" source="alt"/>
+                    </element>
+                    <element name="label_2">
+                        <html name="label_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_2" source="href"/>
+                    </element>
+                    <element name="image_2">
+                        <attribute name="image_2" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_2" source="alt"/>
+                    </element>
+                    <element name="label_3">
+                        <html name="label_3" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_3" source="href"/>
+                    </element>
+                    <element name="image_3">
+                        <attribute name="image_3" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_3" source="alt"/>
+                    </element>
+                    <element name="label_4">
+                        <html name="label_4" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_4" source="href"/>
+                    </element>
+                    <element name="image_4">
+                        <attribute name="image_4" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_4" source="alt"/>
+                    </element>
+                    <element name="label_5">
+                        <html name="label_5" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_5" source="href"/>
+                    </element>
+                    <element name="image_5">
+                        <attribute name="image_5" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_5" source="alt"/>
+                    </element>
+                    <element name="label_6">
+                        <html name="label_6" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_6" source="href"/>
+                    </element>
+                    <element name="image_6">
+                        <attribute name="image_6" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_6" source="alt"/>
+                    </element>
+                    <element name="label_7">
+                        <html name="label_7" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_7" source="href"/>
+                    </element>
+                    <element name="image_7">
+                        <attribute name="image_7" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_7" source="alt"/>
+                    </element>
+                    <element name="label_8">
+                        <html name="label_8" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_8" source="href"/>
+                    </element>
+                    <element name="image_8">
+                        <attribute name="image_8" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_8" source="alt"/>
+                    </element>
+                </elements>
+            </appearance>
+            <appearance name="labels-only-hyva"
+                        default="true"
+                        preview_template="Pointeger_Components/content-type/mobile-mini-menu/labels-only-hyva/preview"
+                        master_template="Pointeger_Components/content-type/mobile-mini-menu/labels-only-hyva/master"
+                        reader="Magento_PageBuilder/js/master-format/read/configurable">
+                <elements>
+                    <element name="main">
+                        <style name="text_align" source="text_align"/>
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="background_color" source="background_color"/>
+                        <style name="background_image" source="background_image" converter="Magento_PageBuilder/js/converter/style/background-image" preview_converter="Magento_PageBuilder/js/converter/style/preview/background-image"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <style name="margins" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/margins" converter="Magento_PageBuilder/js/converter/style/margins"/>
+                        <style name="padding" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/paddings" converter="Magento_PageBuilder/js/converter/style/paddings"/>
+                        <style name="display" source="display" converter="Magento_PageBuilder/js/converter/style/display" preview_converter="Magento_PageBuilder/js/converter/style/preview/display"/>
+                        <attribute name="name" source="data-content-type"/>
+                        <attribute name="appearance" source="data-appearance"/>
+                        <attribute name="jj_styling_mobile_mini_menu" source="data-jj-mobile-mini-menu"/>
+                        <css name="css_classes"/>
+                    </element>
+                    <element name="title_text">
+                        <html name="title_text" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="label_1">
+                        <html name="label_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_1" source="href"/>
+                    </element>
+                    <element name="label_2">
+                        <html name="label_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_2" source="href"/>
+                    </element>
+                    <element name="label_3">
+                        <html name="label_3" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_3" source="href"/>
+                    </element>
+                    <element name="label_4">
+                        <html name="label_4" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_4" source="href"/>
+                    </element>
+                    <element name="label_5">
+                        <html name="label_5" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_5" source="href"/>
+                    </element>
+                    <element name="label_6">
+                        <html name="label_6" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_6" source="href"/>
+                    </element>
+                    <element name="label_7">
+                        <html name="label_7" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_7" source="href"/>
+                    </element>
+                    <element name="label_8">
+                        <html name="label_8" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_8" source="href"/>
+                    </element>
+                </elements>
+            </appearance>
+            <appearance name="labels-images-hyva"
+                        preview_template="Pointeger_Components/content-type/mobile-mini-menu/labels-images-hyva/preview"
+                        master_template="Pointeger_Components/content-type/mobile-mini-menu/labels-images-hyva/master"
+                        reader="Magento_PageBuilder/js/master-format/read/configurable">
+                <elements>
+                    <element name="main">
+                        <style name="text_align" source="text_align"/>
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="background_color" source="background_color"/>
+                        <style name="background_image" source="background_image" converter="Magento_PageBuilder/js/converter/style/background-image" preview_converter="Magento_PageBuilder/js/converter/style/preview/background-image"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <style name="margins" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/margins" converter="Magento_PageBuilder/js/converter/style/margins"/>
+                        <style name="padding" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/paddings" converter="Magento_PageBuilder/js/converter/style/paddings"/>
+                        <style name="display" source="display" converter="Magento_PageBuilder/js/converter/style/display" preview_converter="Magento_PageBuilder/js/converter/style/preview/display"/>
+                        <attribute name="name" source="data-content-type"/>
+                        <attribute name="appearance" source="data-appearance"/>
+                        <attribute name="jj_styling_mobile_mini_menu" source="data-jj-mobile-mini-menu"/>
+                        <css name="css_classes"/>
+                    </element>
+                    <element name="title_text">
+                        <html name="title_text" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="label_1">
+                        <html name="label_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_1" source="href"/>
+                    </element>
+                    <element name="image_1">
+                        <attribute name="image_1" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_1" source="alt"/>
+                    </element>
+                    <element name="label_2">
+                        <html name="label_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_2" source="href"/>
+                    </element>
+                    <element name="image_2">
+                        <attribute name="image_2" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_2" source="alt"/>
+                    </element>
+                    <element name="label_3">
+                        <html name="label_3" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_3" source="href"/>
+                    </element>
+                    <element name="image_3">
+                        <attribute name="image_3" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_3" source="alt"/>
+                    </element>
+                    <element name="label_4">
+                        <html name="label_4" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_4" source="href"/>
+                    </element>
+                    <element name="image_4">
+                        <attribute name="image_4" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_4" source="alt"/>
+                    </element>
+                    <element name="label_5">
+                        <html name="label_5" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_5" source="href"/>
+                    </element>
+                    <element name="image_5">
+                        <attribute name="image_5" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_5" source="alt"/>
+                    </element>
+                    <element name="label_6">
+                        <html name="label_6" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_6" source="href"/>
+                    </element>
+                    <element name="image_6">
+                        <attribute name="image_6" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_6" source="alt"/>
+                    </element>
+                    <element name="label_7">
+                        <html name="label_7" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_7" source="href"/>
+                    </element>
+                    <element name="image_7">
+                        <attribute name="image_7" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_7" source="alt"/>
+                    </element>
+                    <element name="label_8">
+                        <html name="label_8" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <attribute name="link_8" source="href"/>
+                    </element>
+                    <element name="image_8">
+                        <attribute name="image_8" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_8" source="alt"/>
+                    </element>
+                </elements>
+            </appearance>
+        </appearances>
+    </type>
+</config>

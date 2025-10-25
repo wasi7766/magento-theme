@@ -1,0 +1,936 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd" extends="pagebuilder_products_form">
+    <argument name="data" xsi:type="array">
+        <item name="js_config" xsi:type="array">
+            <item name="provider" xsi:type="string">pagebuilder_product_slider_form.pagebuilder_product_slider_form_data_source</item>
+        </item>
+    </argument>
+    <settings>
+        <deps>
+            <dep>pagebuilder_product_slider_form.pagebuilder_product_slider_form_data_source</dep>
+        </deps>
+        <namespace>pagebuilder_product_slider_form</namespace>
+    </settings>
+    <dataSource name="pagebuilder_product_slider_form_data_source">
+        <argument name="data" xsi:type="array">
+            <item name="js_config" xsi:type="array">
+                <item name="component" xsi:type="string">Magento_PageBuilder/js/content-type/products/form/provider</item>
+            </item>
+        </argument>
+        <dataProvider name="pagebuilder_product_slider_form_data_source" class="Magento\PageBuilder\Model\ContentType\DataProvider">
+            <settings>
+                <requestFieldName/>
+                <primaryFieldName/>
+            </settings>
+        </dataProvider>
+    </dataSource>
+    <fieldset name="general" sortOrder="5">
+        <settings>
+            <label translate="true">General settings</label>
+            <collapsible>true</collapsible>
+            <opened>true</opened>
+        </settings>
+        <field name="jj_styling_product_slider" sortOrder="10" formElement="checkbox">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">false</item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>boolean</dataType>
+                <label translate="true">Jomajewellery Styling</label>
+            </settings>
+            <formElements>
+                <checkbox>
+                    <settings>
+                        <valueMap>
+                            <map name="false" xsi:type="string">false</map>
+                            <map name="true" xsi:type="string">true</map>
+                        </valueMap>
+                        <prefer>toggle</prefer>
+                    </settings>
+                </checkbox>
+            </formElements>
+        </field>
+        <field name="filter_menu_enabled" sortOrder="20" formElement="checkbox">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">false</item>
+                    <item name="disabledValues" xsi:type="array">
+                        <item name="none" xsi:type="string">continuous</item>
+                    </item>
+                    <item name="dependentValues" xsi:type="array">
+                        <item name="continuous" xsi:type="string">true</item>
+                    </item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>boolean</dataType>
+                <label translate="true">Enable Filter Menu</label>
+            </settings>
+            <formElements>
+                <checkbox>
+                    <settings>
+                        <valueMap>
+                            <map name="false" xsi:type="string">false</map>
+                            <map name="true" xsi:type="string">true</map>
+                        </valueMap>
+                        <prefer>toggle</prefer>
+                    </settings>
+                </checkbox>
+            </formElements>
+        </field>
+        <field name="button_type" sortOrder="30" formElement="select">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">pagebuilder-button-secondary</item>
+                </item>
+            </argument>
+            <settings>
+                <dataScope>button_type</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button type</label>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options>
+                            <option name="0" xsi:type="array">
+                                <item name="value" xsi:type="string">pagebuilder-button-primary</item>
+                                <item name="label" xsi:type="string" translate="true">Primary</item>
+                            </option>
+                            <option name="1" xsi:type="array">
+                                <item name="value" xsi:type="string">pagebuilder-button-secondary</item>
+                                <item name="label" xsi:type="string" translate="true">Secondary</item>
+                            </option>
+                            <option name="2" xsi:type="array">
+                                <item name="value" xsi:type="string">pagebuilder-button-tertiary</item>
+                                <item name="label" xsi:type="string" translate="true">Tertiary</item>
+                            </option>
+                            <option name="3" xsi:type="array">
+                                <item name="value" xsi:type="string">pagebuilder-button-primary inverse</item>
+                                <item name="label" xsi:type="string" translate="true">Primary (inversed colours)</item>
+                            </option>
+                            <option name="4" xsi:type="array">
+                                <item name="value" xsi:type="string">pagebuilder-button-secondary inverse</item>
+                                <item name="label" xsi:type="string" translate="true">Secondary (inversed colours)</item>
+                            </option>
+                            <option name="5" xsi:type="array">
+                                <item name="value" xsi:type="string">pagebuilder-button-tertiary inverse</item>
+                                <item name="label" xsi:type="string" translate="true">Tertiary (inversed colours)</item>
+                            </option>
+                        </options>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+    </fieldset>
+    <fieldset name="appearance_fieldset" sortOrder="10" component="Magento_PageBuilder/js/form/element/dependent-fieldset">
+        <settings>
+            <imports>
+                <link name="hideFieldset">false</link>
+                <link name="hideLabel">false</link>
+            </imports>
+        </settings>
+        <field name="appearance" formElement="select" sortOrder="10" component="Magento_PageBuilder/js/form/element/dependent-visual-select">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">default</item>
+                    <item name="visible" xsi:type="boolean">false</item>
+                </item>
+            </argument>
+            <formElements>
+                <select>
+                    <settings>
+                        <options class="AppearanceSourceProductSlider"/>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+        <field name="title" sortOrder="20" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">Products</item>
+                </item>
+            </argument>
+            <settings>
+                <dataScope>title</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Slider Title</label>
+            </settings>
+        </field>
+        <htmlContent name="conditions_form" sortOrder="30" template="Magento_PageBuilder/form/element/widget-conditions">
+            <block name="conditions_form" class="Magento\PageBuilder\Block\Adminhtml\Form\Element\ProductConditions">
+                <arguments>
+                    <argument name="formNamespace" xsi:type="string">pagebuilder_product_slider_form</argument>
+                    <argument name="attribute" xsi:type="string">condition_source</argument>
+                    <argument name="label" xsi:type="string" translate="true">Condition</argument>
+                </arguments>
+            </block>
+        </htmlContent>
+        <container name="product_count_group" component="Magento_Ui/js/form/components/group" sortOrder="80">
+            <field name="products_count" sortOrder="20" formElement="input">
+                <argument name="data" xsi:type="array">
+                    <item name="config" xsi:type="array">
+                        <item name="componentDisabled" xsi:type="boolean">true</item>
+                    </item>
+                </argument>
+            </field>
+            <field name="carousel_products_count" sortOrder="10" formElement="input">
+                <argument name="data" xsi:type="array">
+                    <item name="config" xsi:type="array">
+                        <item name="default" xsi:type="number">20</item>
+                    </item>
+                </argument>
+                <settings>
+                    <dataType>number</dataType>
+                    <label translate="true">Number of Products to Display</label>
+                    <additionalClasses>
+                        <class name="admin__field-small">true</class>
+                    </additionalClasses>
+                    <dataScope>carousel_products_count</dataScope>
+                    <validation>
+                        <rule name="required-entry" xsi:type="boolean">true</rule>
+                        <rule name="validate-number" xsi:type="boolean">true</rule>
+                        <rule name="less-than-equals-to" xsi:type="number">999</rule>
+                        <rule name="greater-than-equals-to" xsi:type="number">1</rule>
+                    </validation>
+                </settings>
+            </field>
+        </container>
+        <field name="button_text" sortOrder="81" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>button_text</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button Text</label>
+            </settings>
+        </field>
+        <field name="button_link" sortOrder="82" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>button_link</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button Link</label>
+                <validation>
+                    <rule name="validate-url" xsi:type="boolean">true</rule>
+                </validation>
+            </settings>
+        </field>
+        <field name="filter_label_1" sortOrder="83" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_label_1</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Filter Label 1</label>
+            </settings>
+        </field>
+    </fieldset>
+    <fieldset name="settings" sortOrder="30">
+        <settings>
+            <label translate="true">Slider Settings</label>
+            <collapsible>true</collapsible>
+            <opened>true</opened>
+        </settings>
+        <field name="is_infinite" sortOrder="40" formElement="checkbox">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">false</item>
+                    <item name="disabledValues" xsi:type="array">
+                        <item name="none" xsi:type="string">continuous</item>
+                    </item>
+                    <item name="dependentValues" xsi:type="array">
+                        <item name="continuous" xsi:type="string">true</item>
+                    </item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>boolean</dataType>
+                <label translate="true">Infinite Loop</label>
+            </settings>
+            <formElements>
+                <checkbox>
+                    <settings>
+                        <valueMap>
+                            <map name="false" xsi:type="string">false</map>
+                            <map name="true" xsi:type="string">true</map>
+                        </valueMap>
+                        <prefer>toggle</prefer>
+                    </settings>
+                </checkbox>
+            </formElements>
+        </field>
+        <field name="show_arrows" sortOrder="50" formElement="checkbox">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">false</item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>boolean</dataType>
+                <label translate="true">Show Arrows</label>
+            </settings>
+            <formElements>
+                <checkbox>
+                    <settings>
+                        <valueMap>
+                            <map name="false" xsi:type="string">false</map>
+                            <map name="true" xsi:type="string">true</map>
+                        </valueMap>
+                        <prefer>toggle</prefer>
+                    </settings>
+                </checkbox>
+            </formElements>
+        </field>
+    </fieldset>
+    <fieldset name="filter_settings_2" sortOrder="50">
+        <settings>
+            <label translate="true">Filter 2 Settings</label>
+            <collapsible>true</collapsible>
+            <opened>true</opened>
+        </settings>
+        <field name="filter_label_2" sortOrder="10" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_label_2</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Filter Label 2</label>
+            </settings>
+        </field>
+        <field name="filter_button_label_2" sortOrder="15" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_button_label_2</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button Text 2</label>
+            </settings>
+        </field>
+        <field name="filter_button_link_2" sortOrder="16" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_button_link_2</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button Link 2</label>
+                <validation>
+                    <rule name="validate-url" xsi:type="boolean">true</rule>
+                </validation>
+            </settings>
+        </field>
+        <field name="condition_option" sortOrder="20" formElement="select" component="Magento_PageBuilder/js/form/element/condition-options">
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Select Products By</label>
+                <elementTmpl>Magento_PageBuilder/form/element/visual-select</elementTmpl>
+                <exports>
+                    <link name="category_idsVisible">${$.parentName}.category_ids:visible</link>
+                    <link name="conditionVisible">${$.parentName}.conditions_form_filter_2:visible</link>
+                    <link name="skuVisible">${$.parentName}.sku:visible</link>
+                    <link name="value">${$.parentName}.sort_order:filter</link>
+                </exports>
+                <dataScope>condition_option_filter_2</dataScope>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options>
+                            <option name="0" xsi:type="array">
+                                <item name="size" xsi:type="string">small</item>
+                                <item name="value" xsi:type="string">category_ids</item>
+                                <item name="title" xsi:type="string" translate="true">Category</item>
+                            </option>
+                            <option name="1" xsi:type="array">
+                                <item name="size" xsi:type="string">small</item>
+                                <item name="value" xsi:type="string">sku</item>
+                                <item name="title" xsi:type="string" translate="true">SKU</item>
+                            </option>
+                        </options>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+        <field name="category_ids" component="Magento_Catalog/js/components/new-category" sortOrder="30" formElement="select">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="filterOptions" xsi:type="boolean">true</item>
+                    <item name="multiple" xsi:type="boolean">false</item>
+                    <item name="showCheckbox" xsi:type="boolean">false</item>
+                    <item name="disableLabel" xsi:type="boolean">true</item>
+                    <item name="levelsVisibility" xsi:type="number">1</item>
+                </item>
+            </argument>
+            <settings>
+                <elementTmpl>ui/grid/filters/elements/ui-select</elementTmpl>
+                <label translate="true">Category</label>
+                <dataScope>category_ids_filter_2</dataScope>
+                <componentType>field</componentType>
+                <visible>false</visible>
+                <listens>
+                    <link name="${ $.namespace }.${ $.namespace }:responseData">setParsed</link>
+                </listens>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options class="Magento\Catalog\Ui\Component\Product\Form\Categories\Options"/>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+        <field name="sku" sortOrder="40" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="condition_operator" xsi:type="string">()</item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Product SKUs</label>
+                <dataScope>sku_filter_2</dataScope>
+                <visible>false</visible>
+                <exports>
+                    <link name="condition_operator">${ $.provider }:data.sku-condition_operator</link>
+                </exports>
+                <notice translate="true">Comma separated product SKUs.</notice>
+                <elementTmpl>Magento_PageBuilder/form/element/input-no-maxlength</elementTmpl>
+            </settings>
+        </field>
+        <htmlContent name="conditions_form_filter_2" sortOrder="50" template="Magento_PageBuilder/form/element/widget-conditions" component="Magento_PageBuilder/js/form/element/html">
+            <settings>
+                <visible>false</visible>
+                <additionalClasses>
+                    <class name="admin__field">true</class>
+                </additionalClasses>
+            </settings>
+            <block name="conditions_form_filter_2" class="Magento\PageBuilder\Block\Adminhtml\Form\Element\ProductConditions">
+                <arguments>
+                    <argument name="formNamespace" xsi:type="string">pagebuilder_product_slider_form</argument>
+                    <argument name="attribute" xsi:type="string">condition_source_filter_2</argument>
+                    <argument name="label" xsi:type="string" translate="true">Condition</argument>
+                </arguments>
+            </block>
+        </htmlContent>
+        <field name="sort_order" sortOrder="60" formElement="select" component="Magento_PageBuilder/js/form/element/select-filtered-options">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">position</item>
+                    <item name="excludeOptions" xsi:type="array">
+                        <item name="condition" xsi:type="string">position,position_by_sku</item>
+                        <item name="sku" xsi:type="string">position</item>
+                        <item name="category_ids" xsi:type="string">position_by_sku</item>
+                    </item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Sort By</label>
+                <dataScope>sort_order_filter_2</dataScope>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options class="Magento\PageBuilder\Model\Catalog\Sorting\Options"/>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+    </fieldset>
+    <fieldset name="filter_settings_3" sortOrder="60">
+        <settings>
+            <label translate="true">Filter 3 Settings</label>
+            <collapsible>true</collapsible>
+            <opened>true</opened>
+        </settings>
+        <field name="filter_label_3" sortOrder="10" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_label_3</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Filter Label 3</label>
+            </settings>
+        </field>
+        <field name="filter_button_label_3" sortOrder="15" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_button_label_3</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button Text 3</label>
+            </settings>
+        </field>
+        <field name="filter_button_link_3" sortOrder="16" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_button_link_3</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button Link 3</label>
+                <validation>
+                    <rule name="validate-url" xsi:type="boolean">true</rule>
+                </validation>
+            </settings>
+        </field>
+        <field name="condition_option" sortOrder="20" formElement="select" component="Magento_PageBuilder/js/form/element/condition-options">
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Select Products By</label>
+                <elementTmpl>Magento_PageBuilder/form/element/visual-select</elementTmpl>
+                <exports>
+                    <link name="category_idsVisible">${$.parentName}.category_ids:visible</link>
+                    <link name="conditionVisible">${$.parentName}.conditions_form_filter_3:visible</link>
+                    <link name="skuVisible">${$.parentName}.sku:visible</link>
+                    <link name="value">${$.parentName}.sort_order:filter</link>
+                </exports>
+                <dataScope>condition_option_filter_3</dataScope>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options>
+                            <option name="0" xsi:type="array">
+                                <item name="size" xsi:type="string">small</item>
+                                <item name="value" xsi:type="string">category_ids</item>
+                                <item name="title" xsi:type="string" translate="true">Category</item>
+                            </option>
+                            <option name="1" xsi:type="array">
+                                <item name="size" xsi:type="string">small</item>
+                                <item name="value" xsi:type="string">sku</item>
+                                <item name="title" xsi:type="string" translate="true">SKU</item>
+                            </option>
+                        </options>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+        <field name="category_ids" component="Magento_Catalog/js/components/new-category" sortOrder="30" formElement="select">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="filterOptions" xsi:type="boolean">true</item>
+                    <item name="multiple" xsi:type="boolean">false</item>
+                    <item name="showCheckbox" xsi:type="boolean">false</item>
+                    <item name="disableLabel" xsi:type="boolean">true</item>
+                    <item name="levelsVisibility" xsi:type="number">1</item>
+                </item>
+            </argument>
+            <settings>
+                <elementTmpl>ui/grid/filters/elements/ui-select</elementTmpl>
+                <label translate="true">Category</label>
+                <dataScope>category_ids_filter_3</dataScope>
+                <componentType>field</componentType>
+                <visible>false</visible>
+                <listens>
+                    <link name="${ $.namespace }.${ $.namespace }:responseData">setParsed</link>
+                </listens>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options class="Magento\Catalog\Ui\Component\Product\Form\Categories\Options"/>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+        <field name="sku" sortOrder="40" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="condition_operator" xsi:type="string">()</item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Product SKUs</label>
+                <dataScope>sku_filter_3</dataScope>
+                <visible>false</visible>
+                <exports>
+                    <link name="condition_operator">${ $.provider }:data.sku-condition_operator</link>
+                </exports>
+                <notice translate="true">Comma separated product SKUs.</notice>
+                <elementTmpl>Magento_PageBuilder/form/element/input-no-maxlength</elementTmpl>
+            </settings>
+        </field>
+        <htmlContent name="conditions_form_filter_3" sortOrder="50" template="Magento_PageBuilder/form/element/widget-conditions" component="Magento_PageBuilder/js/form/element/html">
+            <settings>
+                <visible>false</visible>
+                <additionalClasses>
+                    <class name="admin__field">true</class>
+                </additionalClasses>
+            </settings>
+            <block name="conditions_form_filter_3" class="Magento\PageBuilder\Block\Adminhtml\Form\Element\ProductConditions">
+                <arguments>
+                    <argument name="formNamespace" xsi:type="string">pagebuilder_product_slider_form</argument>
+                    <argument name="attribute" xsi:type="string">condition_source_filter_3</argument>
+                    <argument name="label" xsi:type="string" translate="true">Condition</argument>
+                </arguments>
+            </block>
+        </htmlContent>
+        <field name="sort_order" sortOrder="60" formElement="select" component="Magento_PageBuilder/js/form/element/select-filtered-options">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">position</item>
+                    <item name="excludeOptions" xsi:type="array">
+                        <item name="condition" xsi:type="string">position,position_by_sku</item>
+                        <item name="sku" xsi:type="string">position</item>
+                        <item name="category_ids" xsi:type="string">position_by_sku</item>
+                    </item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Sort By</label>
+                <dataScope>sort_order_filter_3</dataScope>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options class="Magento\PageBuilder\Model\Catalog\Sorting\Options"/>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+    </fieldset>
+    <fieldset name="filter_settings_4" sortOrder="70">
+        <settings>
+            <label translate="true">Filter 4 Settings</label>
+            <collapsible>true</collapsible>
+            <opened>true</opened>
+        </settings>
+        <field name="filter_label_4" sortOrder="10" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_label_4</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Filter Label 4</label>
+            </settings>
+        </field>
+        <field name="filter_button_label_4" sortOrder="15" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_button_label_4</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button Text 4</label>
+            </settings>
+        </field>
+        <field name="filter_button_link_4" sortOrder="16" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_button_link_4</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button Link 4</label>
+                <validation>
+                    <rule name="validate-url" xsi:type="boolean">true</rule>
+                </validation>
+            </settings>
+        </field>
+        <field name="condition_option" sortOrder="20" formElement="select" component="Magento_PageBuilder/js/form/element/condition-options">
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Select Products By</label>
+                <elementTmpl>Magento_PageBuilder/form/element/visual-select</elementTmpl>
+                <exports>
+                    <link name="category_idsVisible">${$.parentName}.category_ids:visible</link>
+                    <link name="conditionVisible">${$.parentName}.conditions_form_filter_4:visible</link>
+                    <link name="skuVisible">${$.parentName}.sku:visible</link>
+                    <link name="value">${$.parentName}.sort_order:filter</link>
+                </exports>
+                <dataScope>condition_option_filter_4</dataScope>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options>
+                            <option name="0" xsi:type="array">
+                                <item name="size" xsi:type="string">small</item>
+                                <item name="value" xsi:type="string">category_ids</item>
+                                <item name="title" xsi:type="string" translate="true">Category</item>
+                            </option>
+                            <option name="1" xsi:type="array">
+                                <item name="size" xsi:type="string">small</item>
+                                <item name="value" xsi:type="string">sku</item>
+                                <item name="title" xsi:type="string" translate="true">SKU</item>
+                            </option>
+                        </options>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+        <field name="category_ids" component="Magento_Catalog/js/components/new-category" sortOrder="30" formElement="select">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="filterOptions" xsi:type="boolean">true</item>
+                    <item name="multiple" xsi:type="boolean">false</item>
+                    <item name="showCheckbox" xsi:type="boolean">false</item>
+                    <item name="disableLabel" xsi:type="boolean">true</item>
+                    <item name="levelsVisibility" xsi:type="number">1</item>
+                </item>
+            </argument>
+            <settings>
+                <elementTmpl>ui/grid/filters/elements/ui-select</elementTmpl>
+                <label translate="true">Category</label>
+                <dataScope>category_ids_filter_4</dataScope>
+                <componentType>field</componentType>
+                <visible>false</visible>
+                <listens>
+                    <link name="${ $.namespace }.${ $.namespace }:responseData">setParsed</link>
+                </listens>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options class="Magento\Catalog\Ui\Component\Product\Form\Categories\Options"/>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+        <field name="sku" sortOrder="40" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="condition_operator" xsi:type="string">()</item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Product SKUs</label>
+                <dataScope>sku_filter_4</dataScope>
+                <visible>false</visible>
+                <exports>
+                    <link name="condition_operator">${ $.provider }:data.sku-condition_operator</link>
+                </exports>
+                <notice translate="true">Comma separated product SKUs.</notice>
+                <elementTmpl>Magento_PageBuilder/form/element/input-no-maxlength</elementTmpl>
+            </settings>
+        </field>
+        <htmlContent name="conditions_form_filter_4" sortOrder="50" template="Magento_PageBuilder/form/element/widget-conditions" component="Magento_PageBuilder/js/form/element/html">
+            <settings>
+                <visible>false</visible>
+                <additionalClasses>
+                    <class name="admin__field">true</class>
+                </additionalClasses>
+            </settings>
+            <block name="conditions_form_filter_4" class="Magento\PageBuilder\Block\Adminhtml\Form\Element\ProductConditions">
+                <arguments>
+                    <argument name="formNamespace" xsi:type="string">pagebuilder_product_slider_form</argument>
+                    <argument name="attribute" xsi:type="string">condition_source_filter_4</argument>
+                    <argument name="label" xsi:type="string" translate="true">Condition</argument>
+                </arguments>
+            </block>
+        </htmlContent>
+        <field name="sort_order" sortOrder="60" formElement="select" component="Magento_PageBuilder/js/form/element/select-filtered-options">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">position</item>
+                    <item name="excludeOptions" xsi:type="array">
+                        <item name="condition" xsi:type="string">position,position_by_sku</item>
+                        <item name="sku" xsi:type="string">position</item>
+                        <item name="category_ids" xsi:type="string">position_by_sku</item>
+                    </item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Sort By</label>
+                <dataScope>sort_order_filter_4</dataScope>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options class="Magento\PageBuilder\Model\Catalog\Sorting\Options"/>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+    </fieldset>
+    <fieldset name="filter_settings_5" sortOrder="80">
+        <settings>
+            <label translate="true">Filter 5 Settings</label>
+            <collapsible>true</collapsible>
+            <opened>true</opened>
+        </settings>
+        <field name="filter_label_5" sortOrder="10" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_label_5</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Filter Label 5</label>
+            </settings>
+        </field>
+        <field name="filter_button_label_5" sortOrder="15" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_button_label_5</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button Text 5</label>
+            </settings>
+        </field>
+        <field name="filter_button_link_5" sortOrder="16" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                </item>
+            </argument>
+            <settings>
+                <dataScope>filter_button_link_5</dataScope>
+                <dataType>text</dataType>
+                <label translate="true">Button Link 5</label>
+                <validation>
+                    <rule name="validate-url" xsi:type="boolean">true</rule>
+                </validation>
+            </settings>
+        </field>
+        <field name="condition_option" sortOrder="20" formElement="select" component="Magento_PageBuilder/js/form/element/condition-options">
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Select Products By</label>
+                <elementTmpl>Magento_PageBuilder/form/element/visual-select</elementTmpl>
+                <exports>
+                    <link name="category_idsVisible">${$.parentName}.category_ids:visible</link>
+                    <link name="conditionVisible">${$.parentName}.conditions_form_filter_5:visible</link>
+                    <link name="skuVisible">${$.parentName}.sku:visible</link>
+                    <link name="value">${$.parentName}.sort_order:filter</link>
+                </exports>
+                <dataScope>condition_option_filter_5</dataScope>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options>
+                            <option name="0" xsi:type="array">
+                                <item name="size" xsi:type="string">small</item>
+                                <item name="value" xsi:type="string">category_ids</item>
+                                <item name="title" xsi:type="string" translate="true">Category</item>
+                            </option>
+                            <option name="1" xsi:type="array">
+                                <item name="size" xsi:type="string">small</item>
+                                <item name="value" xsi:type="string">sku</item>
+                                <item name="title" xsi:type="string" translate="true">SKU</item>
+                            </option>
+                        </options>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+        <field name="category_ids" component="Magento_Catalog/js/components/new-category" sortOrder="30" formElement="select">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="filterOptions" xsi:type="boolean">true</item>
+                    <item name="multiple" xsi:type="boolean">false</item>
+                    <item name="showCheckbox" xsi:type="boolean">false</item>
+                    <item name="disableLabel" xsi:type="boolean">true</item>
+                    <item name="levelsVisibility" xsi:type="number">1</item>
+                </item>
+            </argument>
+            <settings>
+                <elementTmpl>ui/grid/filters/elements/ui-select</elementTmpl>
+                <label translate="true">Category</label>
+                <dataScope>category_ids_filter_5</dataScope>
+                <componentType>field</componentType>
+                <visible>false</visible>
+                <listens>
+                    <link name="${ $.namespace }.${ $.namespace }:responseData">setParsed</link>
+                </listens>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options class="Magento\Catalog\Ui\Component\Product\Form\Categories\Options"/>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+        <field name="sku" sortOrder="40" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="condition_operator" xsi:type="string">()</item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Product SKUs</label>
+                <dataScope>sku_filter_5</dataScope>
+                <visible>false</visible>
+                <exports>
+                    <link name="condition_operator">${ $.provider }:data.sku-condition_operator</link>
+                </exports>
+                <notice translate="true">Comma separated product SKUs.</notice>
+                <elementTmpl>Magento_PageBuilder/form/element/input-no-maxlength</elementTmpl>
+            </settings>
+        </field>
+        <htmlContent name="conditions_form_filter_5" sortOrder="50" template="Magento_PageBuilder/form/element/widget-conditions" component="Magento_PageBuilder/js/form/element/html">
+            <settings>
+                <visible>false</visible>
+                <additionalClasses>
+                    <class name="admin__field">true</class>
+                </additionalClasses>
+            </settings>
+            <block name="conditions_form_filter_5" class="Magento\PageBuilder\Block\Adminhtml\Form\Element\ProductConditions">
+                <arguments>
+                    <argument name="formNamespace" xsi:type="string">pagebuilder_product_slider_form</argument>
+                    <argument name="attribute" xsi:type="string">condition_source_filter_5</argument>
+                    <argument name="label" xsi:type="string" translate="true">Condition</argument>
+                </arguments>
+            </block>
+        </htmlContent>
+        <field name="sort_order" sortOrder="60" formElement="select" component="Magento_PageBuilder/js/form/element/select-filtered-options">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">position</item>
+                    <item name="excludeOptions" xsi:type="array">
+                        <item name="condition" xsi:type="string">position,position_by_sku</item>
+                        <item name="sku" xsi:type="string">position</item>
+                        <item name="category_ids" xsi:type="string">position_by_sku</item>
+                    </item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Sort By</label>
+                <dataScope>sort_order_filter_5</dataScope>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options class="Magento\PageBuilder\Model\Catalog\Sorting\Options"/>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+    </fieldset>
+</form>

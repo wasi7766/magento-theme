@@ -1,0 +1,191 @@
+/**
+ * @copyright Copyright (c) 2024 Pointeger, Ltd. (https://pointeger.com/)
+ * @author    Pointeger <info@pointeger.com>
+ * @license   MIT
+ */
+@import "../../_core_colours.less";
+@import "../../_typography.less";
+
+& when (@media-common = true) {
+    .pagebuilder-content-type {
+        .category-block-wrapper {
+            padding: 0 0 64px 16px;
+
+            .swiper {
+                padding: 0 16px 0 0;
+            }
+
+            .swiper-wrapper {
+                max-width: 1920px;
+                display: flex;
+                margin: 0 auto;
+            }
+        }
+
+        .g-badge {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: @colour-white-100;
+            padding: 8px;
+            .typography-button(small);
+            line-height: 1;
+        }
+
+        .categoryblock-section {
+            .categoryblock {
+                &-title {
+                    .typography-h2(small);
+                }
+            }
+        }
+
+        .jj-typography {
+
+            .g-badge {
+                .typography-button(jj);
+                line-height: 1;
+            }
+
+            .categoryblock-section {
+                .categoryblock {
+                    &-title {
+                        .typography-h2(jj-small);
+                    }
+                }
+            }
+        }
+
+        .categoryblock-region-title {
+            .typography-h1(small);
+            text-align: center;
+        }
+
+        .jj-typography {
+            .categoryblock-region-title {
+                .typography-h1(jj-small);
+            }
+        }
+
+        .categoryblock-section {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: end;
+            opacity: 1;
+            -webkit-transition: .1s ease-in-out;
+            transition: .1s ease-in-out;
+            max-width: 255px;
+            min-width: 255px;
+
+            &:hover {
+                opacity: .8;
+            }
+
+            .image-wrapper {
+                font-size: 0;
+                width: 100%;
+                text-decoration: none;
+            }
+
+            .categoryblock {
+                &-bg {
+                    display: block;
+                    width: 100%;
+                    aspect-ratio: 40 / 47;
+
+                    img {
+                        object-fit: cover;
+                        height: 100%;
+                        width: 100%;
+                    }
+                }
+
+                &-title {
+                    margin: 16px 0 0;
+                }
+            }
+        }
+    }
+
+    @media only screen and (min-width: @screen__xs) {
+        .pagebuilder-content-type {
+            .categoryblock-banner {
+                flex-direction: row;
+                padding: 0 24px;
+            }
+
+            .categoryblock-regiontitle {
+                margin-bottom: 32px;
+                .typography-h1(large);
+            }
+
+            .jj-typography {
+                .categoryblock-region-title {
+                    .typography-h1(jj-large);
+                }
+            }
+
+            .categoryblock-section {
+                flex: 1;
+
+                .categoryblock {
+                    &-title {
+                        text-align: center;
+                        .typography-h2();
+                    }
+                }
+            }
+
+            .jj-typography {
+                .categoryblock-section {
+                    .categoryblock {
+                        &-title {
+                            .typography-h2(jj-large);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @media only screen and (min-width: @screen__s) {
+        .pagebuilder-content-type {
+            .category-block-wrapper {
+                padding: 0 16px 64px;
+
+                .swiper {
+                    padding: 0;
+                }
+
+                .swiper-wrapper {
+                    gap: 8px;
+
+                    .swiper-slide {
+                        margin: 0 !important;
+                    }
+                }
+            }
+
+            .categoryblock-section {
+                min-width: 25%;
+                max-width: 33%;
+            }
+        }
+    }
+
+    @media only screen and (min-width: @screen__m) {
+        .pagebuilder-content-type {
+            .categoryblock-region-title {
+                .typography-h1();
+            }
+
+            .jj-typography {
+                .categoryblock-region-title {
+                    .typography-h1(jj-large);
+                }
+            }
+        }
+    }
+}

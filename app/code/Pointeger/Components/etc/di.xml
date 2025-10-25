@@ -1,0 +1,100 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\PageBuilder\Model\Config">
+        <arguments>
+            <argument name="readerComposite" xsi:type="array">
+                <item name="hero_banner_reader" xsi:type="array">
+                    <item name="class" xsi:type="string">Magento\PageBuilder\Model\Config\Reader\Xml</item>
+                    <item name="sortOrder" xsi:type="string">20</item>
+                </item>
+                <item name="catalog_banner_reader" xsi:type="array">
+                    <item name="class" xsi:type="string">Magento\PageBuilder\Model\Config\Reader\Xml</item>
+                    <item name="sortOrder" xsi:type="string">30</item>
+                </item>
+                <item name="category_block_reader" xsi:type="array">
+                    <item name="class" xsi:type="string">Magento\PageBuilder\Model\Config\Reader\Xml</item>
+                    <item name="sortOrder" xsi:type="string">20</item>
+                </item>
+                <item name="press_region_reader" xsi:type="array">
+                    <item name="class" xsi:type="string">Magento\PageBuilder\Model\Config\Reader\Xml</item>
+                    <item name="sortOrder" xsi:type="string">40</item>
+                </item>
+                <item name="accordion_reader" xsi:type="array">
+                    <item name="class" xsi:type="string">Magento\PageBuilder\Model\Config\Reader\Xml</item>
+                    <item name="sortOrder" xsi:type="string">50</item>
+                </item>
+                <item name="accordion_item_reader" xsi:type="array">
+                    <item name="class" xsi:type="string">Magento\PageBuilder\Model\Config\Reader\Xml</item>
+                    <item name="sortOrder" xsi:type="string">60</item>
+                </item>
+                <item name="image_text_reader" xsi:type="array">
+                    <item name="class" xsi:type="string">Magento\PageBuilder\Model\Config\Reader\Xml</item>
+                    <item name="sortOrder" xsi:type="string">40</item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
+    <preference for="Magento\PageBuilder\Controller\Adminhtml\ContentType\Image\Upload"
+                type="Pointeger\Components\Controller\Adminhtml\ContentType\Image\Upload"/>
+    <type name="Magento\PageBuilder\Model\WidgetInitializerConfig">
+        <arguments>
+            <argument name="config" xsi:type="array">
+                <item name="pointeger_product_slider" xsi:type="array">
+                    <item name="default" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/product-slider/appearance/default/widget</item>
+                    </item>
+                </item>
+                <item name="pointeger_categoryblock" xsi:type="array">
+                    <item name="default" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/category-block/appearance/default/widget</item>
+                    </item>
+                </item>
+                <item name="pointeger_press_region" xsi:type="array">
+                    <item name="default" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/press-region/appearance/default/widget</item>
+                    </item>
+                </item>
+                <item name="pointeger_image_text" xsi:type="array">
+                    <item name="default" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/image-text/appearance/default/widget</item>
+                    </item>
+                </item>
+                <item name="pointeger_accordion" xsi:type="array">
+                    <item name="default" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/accordion/appearance/default/widget</item>
+                    </item>
+                </item>
+                <item name="pointeger_herobanner" xsi:type="array">
+                    <item name="default" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/old-hero-banner/appearance/default/widget</item>
+                    </item>
+                </item>
+                <item name="pointeger_categorybanner" xsi:type="array">
+                    <item name="default" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/category-banner/appearance/default/widget</item>
+                    </item>
+                </item>
+                <item name="pointeger_basictextblock" xsi:type="array">
+                    <item name="default" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/basic-text-block/appearance/default/widget</item>
+                    </item>
+                </item>
+                <item name="pointeger_pageheader" xsi:type="array">
+                    <item name="default" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/page-header/appearance/default/widget</item>
+                    </item>
+                </item>
+                <item name="pointeger_mobileminimenu" xsi:type="array">
+                    <item name="labels-only" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/mobile-mini-menu/appearance/default/widget</item>
+                        <item name="appearance" xsi:type="string">labels-only</item>
+                    </item>
+                    <item name="labels-images" xsi:type="array">
+                        <item name="component" xsi:type="string">Pointeger_Components/js/content-type/mobile-mini-menu/appearance/default/widget</item>
+                        <item name="appearance" xsi:type="string">labels-images</item>
+                    </item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
+</config>

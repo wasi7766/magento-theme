@@ -1,0 +1,142 @@
+<!-- preview.html -->
+<div attr="data.main.attributes"
+     ko-style="data.main.style"
+     class="pagebuilder-old-hero-banner"
+     css="data.main.css"
+     event="{ mouseover: onMouseOver, mouseout: onMouseOut }, mouseoverBubble: false">
+
+    <render args="getOptions().template" ></render>
+    <div if="data.banner.css"
+         class="old-hero-banner"
+         attr="data.banner.attributes"
+         ko-style="data.banner.style"
+         css="data.banner.css">
+        <div if="data.container.css"
+             class="hero-container hero-section section-1"
+             attr="data.container.attributes"
+             ko-style="data.container.style"
+             css="data.container.css">
+            <div if="data.hero_visual_video_1.html">
+                <video class="hero-bg video" loop muted autoplay playsinline>
+                    <div class="video-src-hidden" data-element="hero_visual_video_1" html="data.hero_visual_video_1.html"></div>
+                    <source type="video/mp4"
+                            data-bind= "attr: { src: data.hero_visual_video_1.html }">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div ifnot="data.hero_visual_video_1.html">
+                <picture if="data.hero_visual_1.attributes().src" class="hero-bg">
+                    <source media="(min-width:480px)"
+                            data-element="hero_visual_1"
+                            data-bind="attr: { srcset: data.hero_visual_1.attributes().src, src: data.hero_visual_1.attributes().src, alt: data.hero_visual_1.attributes().alt }">
+                    <img attr="data.hero_visual_mobile_1.attributes">
+                </picture>
+            </div>
+
+            <div if="data.hero_svg_title_1.attributes().src"
+                 class="hero-svg-container">
+                <picture>
+                    <source media="(min-width:480px)"
+                            data-element="hero_svg_title_1"
+                            data-bind="attr: { srcset: data.hero_svg_title_1.attributes().src, src: data.hero_svg_title_1.attributes().src, alt: data.hero_svg_title_1.attributes().alt }">
+                    <img attr="data.hero_svg_title_mobile_1.attributes">
+                </picture>
+            </div>
+
+            <span if="data.eye_brow_text_1.html"
+                  class="hero-lead" data-element="eye_brow_text_1" html="data.eye_brow_text_1.html"
+                  data-bind="liveEdit: { field: 'eye_brow_text_1' }" ko-style="data.eye_brow_text_1.style">
+            </span>
+
+            <span if="data.badge_text_1.html"
+                  class="g-badge" data-element="badge_text_1" html="data.badge_text_1.html"
+                  data-bind="liveEdit: { field: 'badge_text_1' }"></span>
+
+            <span if="data.info_icon_text.html"
+                  class="info-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="11.25" transform="rotate(-180 12 12)" stroke="white" stroke-width="1.5"/>
+                        <path d="M0.588537 3.78596H3.08901L3.22273 9.84327L0.454821 9.84327L0.588537 3.78596ZM1.85883 0.215762C2.75473 0.215762 3.34307 0.844225 3.34307 1.64652C3.34307 2.46218 2.72798 3.09064 1.85883 3.09064C0.96294 3.09064 0.347849 2.46218 0.347849 1.64652C0.347849 0.844225 0.96294 0.215762 1.85883 0.215762Z" fill="white" transform="translate(10, 7)"/>
+                    </svg>
+                </span>
+            <div if="data.info_icon_text.html"
+                 class="info-bubble">
+                    <span html="data.info_icon_text.html"
+                          data-element="info_icon_text"
+                          class="info-bubble-text"></span>
+            </div>
+
+            <h1 if="data.hero_title_1.html" ifnot="data.hero_svg_title_1.attributes().src"
+                class="hero-title" data-element="hero_title_1" html="data.hero_title_1.html"
+                ko-style="data.eye_brow_text_1.style"
+                data-bind="liveEdit: { field: 'hero_title_1' }"></h1>
+            <p if="data.hero_lead_copy_1.html"
+               class="hero-lead" data-element="hero_lead_copy_1" html="data.hero_lead_copy_1.html"
+               ko-style="data.eye_brow_text_1.style"
+               data-bind="liveEdit: { field: 'hero_lead_copy_1' }"></p>
+            <a if="data.hero_button_1.html"
+               class="hero-button-wrapper"
+               data-bind="attr: { href: data.hero_button_1.attributes().href }"></a>
+            <a if="data.hero_button_1.html"
+               data-bind="liveEdit: { field: 'hero_button_1' }"
+               css="data.hero_button_1.css"
+               attr="data.hero_button_1.attributes"></a>
+        </div>
+        <div
+            class="hero-section section-2"
+            ko-style="data.container2.style"
+            attr="data.container2.attributes"
+            css="data.container2.css"
+        >
+            <div if="data.hero_visual_video_2.html">
+                <video class="hero-bg video" loop muted autoplay playsinline>
+                    <div class="video-src-hidden" data-element="hero_visual_video_2" html="data.hero_visual_video_2.html"></div>
+                    <source type="video/mp4"
+                            data-bind= "attr: { src: data.hero_visual_video_2.html }">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div ifnot="data.hero_visual_video_2.html">
+                <picture if="data.hero_visual_2.attributes().src" class="hero-bg">
+                    <source media="(min-width:480px)"
+                            data-element="hero_visual_2"
+                            data-bind="attr: { srcset: data.hero_visual_2.attributes().src, src: data.hero_visual_2.attributes().src, alt: data.hero_visual_2.attributes().alt }">
+                    <img attr="data.hero_visual_mobile_2.attributes">
+                </picture>
+            </div>
+
+            <div if="data.hero_svg_title_2.attributes().src"
+                 class="hero-svg-container">
+                <picture>
+                    <source media="(min-width:480px)"
+                            data-element="hero_svg_title_2"
+                            data-bind="attr: { srcset: data.hero_svg_title_2.attributes().src, src: data.hero_svg_title_2.attributes().src, alt: data.hero_svg_title_2.attributes().alt }">
+                    <img attr="data.hero_svg_title_mobile_2.attributes">
+                </picture>
+            </div>
+            <span if="data.eye_brow_text_2.html"
+                  class="hero-lead" data-element="eye_brow_text_2" html="data.eye_brow_text_2.html"
+                  data-bind="liveEdit: { field: 'eye_brow_text_2' }" ko-style="data.eye_brow_text_2.style">
+            </span>
+
+            <span if="data.badge_text_2.html"
+                  class="g-badge" data-element="badge_text_2" html="data.badge_text_2.html"
+                  data-bind="liveEdit: { field: 'badge_text_2' }"></span>
+            <h2 if="data.hero_title_2.html" ifnot="data.hero_svg_title_2.attributes().src"
+                class="hero-title" data-element="hero_title_2" html="data.hero_title_2.html"
+                ko-style="data.eye_brow_text_2.style"
+                data-bind="liveEdit: { field: 'hero_title_2' }"></h2>
+            <p if="data.hero_lead_copy_2.html"
+               class="hero-lead" data-element="hero_lead_copy_2" html="data.hero_lead_copy_2.html"
+               ko-style="data.eye_brow_text_2.style"
+               data-bind="liveEdit: { field: 'hero_lead_copy_2' }"></p>
+            <a if="data.hero_button_2.html"
+               class="hero-button-wrapper" data-element="hero_button_2"
+               attr="data.hero_button_2.attributes"></a>
+            <a if="data.hero_button_2.html"
+               data-bind="liveEdit: { field: 'hero_button_2' }"
+               css="data.hero_button_2.css"
+               attr="data.hero_button_2.attributes"></a>
+        </div>
+    </div>
+</div>

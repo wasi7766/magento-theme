@@ -1,0 +1,149 @@
+//
+//  Backend preview styles
+//  _____________________________________________
+
+@import "../../_core_colours.less";
+@import "../../_typography.less";
+
+& when (@media-common = true) {
+
+    .page-header-wrapper {
+        display: flex;
+        max-width: 1920px;
+        margin: 0 auto;
+        flex-direction: column;
+
+        .media-area {
+            flex: 1 0 50%;
+            overflow: hidden;
+            order: 1;
+            max-height: 275px;
+
+            source,
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            video {
+                object-fit: cover;
+
+                .video-src-hidden {
+                    display: none;
+                }
+            }
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex: 1 0 50%;
+            background: #F1EEE9;
+            min-height: 100%;
+            padding: 32px;
+            order: 2;
+
+            h1 {
+                .typography-hero(small);
+                position: relative;
+                text-align: center;
+                margin: 0 0 24px;
+                font-weight: 700 !important;
+            }
+
+            p {
+                .typography-body(small, @colour-black-60-body);
+                position: relative;
+                text-align: center;
+                font-weight: 300 !important;
+                margin-bottom: 0;
+            }
+
+            .button-container {
+                margin-top: 32px;
+            }
+        }
+
+        &.jj-typography {
+            h1 {
+                font-weight: 600 !important;
+                letter-spacing: 3.24px !important;
+            }
+
+            //Add preview styling even though button look will depend on website where it's seen
+            .pagebuilder-button-primary {
+                border-width: 1px;
+                font-weight: 600;
+            }
+
+            .pagebuilder-button-secondary {
+                border-width: 1px;
+                font-weight: 600;
+            }
+
+            .pagebuilder-button-tertiary {
+                border-bottom-width: 1px;
+                font-weight: 600;
+            }
+        }
+    }
+
+}
+
+//
+//  Tablet
+//  _____________________________________________
+
+.media-width(@extremum, @break) when (@extremum = 'min') and (@break = @screen__s) {
+
+    .page-header-wrapper {
+        flex-direction: row;
+        height: 334px;
+
+        .media-area {
+            order: 2;
+            max-height: inherit;
+        }
+
+        .content {
+            order: 1;
+            padding: 0 56px;
+        }
+
+        &.jj-typography {
+            h1 {
+                letter-spacing: 5.04px !important;
+            }
+        }
+    }
+
+}
+
+//
+//  Desktop
+//  _____________________________________________
+
+.media-width(@extremum, @break) when (@extremum = 'min') and (@break = @screen__xl) {
+
+    .page-header-wrapper {
+        height: 420px;
+
+        .content {
+            h1, p {
+                max-width: 550px;
+            }
+
+            h1 {
+                .typography-hero(large);
+            }
+
+            p {
+                .typography-body(large, @colour-black-60-body);
+            }
+        }
+    }
+
+}

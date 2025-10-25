@@ -1,0 +1,44 @@
+{
+    "name": "amasty/module-shopby-subscription-package-premium",
+    "description": "Improved Layered Navigation Subscription Package Premium by Amasty",
+    "require": {
+        "php": ">=7.3",
+        "amasty/base": ">=1.20.0",
+        "amasty/module-shopby-premium": ">=3.1.1"
+    },
+    "suggest": {
+        "amasty/module-shopby-hyva-compatibility": "Install module-shopby-hyva-compatibility module to activate the integration with Hyva Theme",
+        "amasty/module-shop-by-base-hyva-compatibility": "Install module-shop-by-base-hyva-compatibility module to activate the integration Base module with Hyva Theme.",
+        "amasty/module-shop-by-brand-hyva-compatibility": "Install module-shop-by-brand-hyva-compatibility module to activate the integration Brand module with Hyva Theme",
+        "amasty/module-shopby-grouped-options-hyva": "Install module-shop-by-brand-hyva-compatibility module to activate the integration Grouper Options module with Hyva Theme",
+        "amasty/module-shop-by-filter-highlight": "Install this package in order to use custom filter highlight color functionality",
+        "amasty/shop-by-redirect": "Install this package to enable 301 redirect for SEO-optimized Urls functionality",
+        "amasty/module-shopby-setting-export-entity": "Install this package for Export compatibility",
+        "amasty/module-shopby-setting-import-entity": "Install this package for Import compatibility",
+        "amasty/module-scroll-hyva": "Install this package to ensure the Ajax Scroll extension works with Hyv\u00e4 Theme.",
+        "amasty/shop-by-brand-widget": "Install this package in order to manage Slider Widget Brands.",
+        "amasty/module-shop-by-brand-subscription-functionality": "Install this package for compatibility with subscription features.",
+        "amasty/module-improved-layered-navigation-page-import-entity": "Install this package for Import Custom Pages compatibility.",
+        "amasty/module-improved-layered-navigation-page-export-entity": "Install this package for Export Custom Pages compatibility.",
+        "amasty/module-shopby-subscription-functionality": "Install this package for compatibility with subscription features.",
+        "amasty/module-ajax-scroll-subscription-package": "Install this package for compatibility  with Ajax Scroll subscription features.",
+        "amasty/module-shopby-premium-subscription-functionality": "Install this package for compatibility with subscription features.",
+        "amasty/module-shopby-filter-analytics-hyva": "Install this package to ensure the Filter Analytics works with Hyv\u00e4 Theme.",
+        "amasty/module-shop-by-brand-subscription-functionality-hyva": "Install this package to ensure the Shop By Brand Subscription Functionality works with Hyv\u00e4 Theme.",
+        "amasty/module-ai-shop-by-brand-content-generator": "Install this package for Ai Content Generator module compatibility.",
+        "amasty/module-shop-by-canonical-management": "This package provides the possibility of adding canonical URL for Noindex Pages.",
+        "amasty/module-shop-by-multiselect-price-ranges": "Install this package to enable multiselect for price range type of filtration."
+    },
+    "homepage": "https://amasty.com/",
+    "type": "magento2-module",
+    "version": "3.1.1",
+    "license": "proprietary",
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Amasty\\ShopbySubscriptionPackagePremium\\": ""
+        }
+    }
+}

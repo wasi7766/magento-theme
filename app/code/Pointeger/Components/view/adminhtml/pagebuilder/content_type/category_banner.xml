@@ -1,0 +1,130 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
+    <type name="pointeger_categorybanner"
+          label="Category Banner"
+          menu_section="jj_components"
+          component="Magento_PageBuilder/js/content-type"
+          preview_component="Pointeger_Components/js/content-type/category-banner/preview"
+          master_component="Magento_PageBuilder/js/content-type/master"
+          form="pagebuilder_category_banner_form"
+          sortOrder="22"
+          translate="label">
+        <children default_policy="deny"/>
+        <appearances>
+            <appearance name="default"
+                        default="true"
+                        preview_template="Pointeger_Components/content-type/category-banner/default/preview"
+                        master_template="Pointeger_Components/content-type/category-banner/default/master"
+                        reader="Magento_PageBuilder/js/master-format/read/configurable">
+                <elements>
+                    <element name="main">
+                        <style name="text_align" source="text_align"/>
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="background_color" source="background_color"/>
+                        <style name="background_image" source="background_image" converter="Magento_PageBuilder/js/converter/style/background-image" preview_converter="Magento_PageBuilder/js/converter/style/preview/background-image"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <style name="margins" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/margins" converter="Magento_PageBuilder/js/converter/style/margins"/>
+                        <style name="padding" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/paddings" converter="Magento_PageBuilder/js/converter/style/paddings"/>
+                        <style name="display" source="display" converter="Magento_PageBuilder/js/converter/style/display" preview_converter="Magento_PageBuilder/js/converter/style/preview/display"/>
+                        <attribute name="name" source="data-content-type"/>
+                        <attribute name="appearance" source="data-appearance"/>
+                        <attribute name="jj_styling_category_banner" source="data-jj-styling-category-banner"/>
+                        <css name="css_classes"/>
+                    </element>
+                    <element name="category_visual_1">
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <static_style source="max-width" value="100%"/>
+                        <static_style source="height" value="auto"/>
+                        <attribute name="category_visual_1" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_1" source="alt"/>
+                    </element>
+                    <element name="category_visual_2">
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <static_style source="max-width" value="100%"/>
+                        <static_style source="height" value="auto"/>
+                        <attribute name="category_visual_2" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_2" source="alt"/>
+                    </element>
+                    <element name="category_visual_video_1">
+                        <style name="text_align" source="text_align"/>
+                        <html name="category_visual_video_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="category_visual_video_2">
+                        <style name="text_align" source="text_align"/>
+                        <html name="category_visual_video_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="category_visual_mobile_1">
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <static_style source="max-width" value="100%"/>
+                        <static_style source="height" value="auto"/>
+                        <attribute name="category_visual_mobile_1" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_1" source="alt"/>
+                    </element>
+                    <element name="category_visual_mobile_2">
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <static_style source="max-width" value="100%"/>
+                        <static_style source="height" value="auto"/>
+                        <attribute name="category_visual_mobile_2" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_2" source="alt"/>
+                    </element>
+                    <element name="badge_text_1">
+                        <style name="text_align" source="text_align"/>
+                        <html name="badge_text_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="badge_text_2">
+                        <style name="text_align" source="text_align" />
+                        <html name="badge_text_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="category_title_1">
+                        <style name="text_align" source="text_align"/>
+                        <html name="category_title_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="category_title_2">
+                        <style name="text_align" source="text_align" />
+                        <html name="category_title_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="category_lead_copy_1">
+                        <style name="text_align" source="text_align"/>
+                        <html name="category_lead_copy_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="category_lead_copy_2">
+                        <style name="text_align" source="text_align" />
+                        <html name="category_lead_copy_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="category_button_1">
+                        <style name="text_align" source="text_align"/>
+                        <html name="category_button_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <css name="category_button_type_1"/>
+                    </element>
+                    <element name="category_button_2">
+                        <style name="text_align" source="text_align" />
+                        <html name="category_button_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                        <css name="category_button_type_2"/>
+                    </element>
+                    <element name="category_button_link_1">
+                        <style name="text_align" source="text_align"/>
+                        <html name="category_button_link_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="category_button_link_2">
+                        <style name="text_align" source="text_align"/>
+                        <html name="category_button_link_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                </elements>
+            </appearance>
+        </appearances>
+    </type>
+</config>

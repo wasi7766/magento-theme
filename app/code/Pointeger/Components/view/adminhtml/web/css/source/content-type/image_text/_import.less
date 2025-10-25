@@ -1,0 +1,57 @@
+@import "../../_core_colours.less";
+@import "../../_typography.less";
+.pagebuilder-image-text{
+    .image-text-wrapper {
+        .image-text-container {
+            .image-text {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+                h3[data-element="main_title"] {
+                    margin: 32px 0;
+                    text-transform: uppercase;
+                    font-weight: 500;
+                    font-size: 18px;
+                    line-height: 25.2px;
+                    color: #000000;
+                }
+            }
+        }
+    }
+}
+
+.pagination-logos {
+    .img-text-wrapper {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 10px;
+        div.img-text-item{
+            .image-logo {
+                img {
+                    min-width:100% ;
+                }
+            }
+
+            .title {
+                padding-left: 3px;
+                max-height: 12px;
+                color: black;
+                font-size: 16px;
+                font-weight: 500;
+                margin-bottom: 15px;
+                margin-top: 5px;
+                text-align: left;
+            }
+
+            .description {
+                padding-left: 3px;
+                max-height: 75px;
+                overflow-y: hidden;
+                color: #666;
+                text-align: left;
+            }
+        }
+    }
+}
