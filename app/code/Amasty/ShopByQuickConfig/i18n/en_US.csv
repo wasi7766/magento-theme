@@ -1,0 +1,43 @@
+"Parameter attribute_code is required","Parameter attribute_code is required"
+Cancel,Cancel
+"Please update Amasty Base module. Re-upload it and replace all the files.","Please update Amasty Base module. Re-upload it and replace all the files."
+"Enable the module-mage-2.4.5-fix module for the extension to function correctly. Please, run the following command in the SSH: composer require amasty/module-mage-2.4.5-fix","Enable the module-mage-2.4.5-fix module for the extension to function correctly. Please, run the following command in the SSH: composer require amasty/module-mage-2.4.5-fix"
+"Considering your current Magento version, please disable the module-mage-2.4.5-fix module to prevent frontend issues, as it is only compatible with version 2.4.5. Please, run the following command in the SSH: php bin/magento module:disable Amasty_Mage245Fix","Considering your current Magento version, please disable the module-mage-2.4.5-fix module to prevent frontend issues, as it is only compatible with version 2.4.5. Please, run the following command in the SSH: php bin/magento module:disable Amasty_Mage245Fix"
+"Enable the module-shop-by-live-search module to activate Live Search and Improved Layered Navigation integration. Please, run the following command in the SSH: composer require amasty/module-shop-by-live-search","Enable the module-shop-by-live-search module to activate Live Search and Improved Layered Navigation integration. Please, run the following command in the SSH: composer require amasty/module-shop-by-live-search"
+"Enable the module-shopby-livesearch-root-category module to activate Live Search and Improved Layered Navigation integration. Please, run the following command in the SSH: composer require amasty/module-shopby-livesearch-root-category","Enable the module-shopby-livesearch-root-category module to activate Live Search and Improved Layered Navigation integration. Please, run the following command in the SSH: composer require amasty/module-shopby-livesearch-root-category"
+"Empty Request","Empty Request"
+"Configuration was saved successfully","Configuration was saved successfully"
+"Error. Please see the log for more information.","Error. Please see the log for more information."
+"Navigation Filters","Navigation Filters"
+"The item was moved successfully.","The item was moved successfully."
+"Invalid Data","Invalid Data"
+"The changes for ""%1"" were saved successfully.","The changes for ""%1"" were saved successfully."
+"Can not load Filter with code ""%1""","Can not load Filter with code ""%1"""
+"Amasty Custom Filter","Amasty Custom Filter"
+Yes/No,Yes/No
+Dropdown,Dropdown
+"Visual Swatch","Visual Swatch"
+"Text Swatch","Text Swatch"
+"Multiple Select","Multiple Select"
+Price,Price
+"Add/Remove Filters","Add/Remove Filters"
+"Previous Page","Previous Page"
+"Next Page","Next Page"
+Products,Products
+"Do not display this warning again.","Do not display this warning again."
+"Are you sure?","Are you sure?"
+"Improved Layered Navigation","Improved Layered Navigation"
+"Manage Navigation Filters","Manage Navigation Filters"
+"Improved Layered Navigation: Quick Config","Improved Layered Navigation: Quick Config"
+Information,Information
+"Please select...","Please select..."
+"Use in Layered Navigation","Use in Layered Navigation"
+"Filter Label","Filter Label"
+"Attribute Code","Attribute Code"
+"Catalog Input Type","Catalog Input Type"
+"Sidebar Block","Sidebar Block"
+Edit,Edit
+"Top Block","Top Block"
+Back,Back
+"Save and Continue Edit","Save and Continue Edit"
+"Save Changes","Save Changes"

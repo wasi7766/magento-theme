@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "516ccaa8af518691987c8c5c052316a9",
+    "content-hash": "ce8c81416d30ccecb254191109feb4fb",
     "packages": [
         {
             "name": "2tvenom/cborencode",
@@ -22218,6 +22218,43 @@
             "time": "2025-10-07T08:20:13+00:00"
         },
         {
+            "name": "swissup/module-breeze-amasty-shopby",
+            "version": "1.4.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/breezefront/module-breeze-amasty-shopby.git",
+                "reference": "ea55d6effb7045587aebb886f1d1bb2d05cdcfa5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/breezefront/module-breeze-amasty-shopby/zipball/ea55d6effb7045587aebb886f1d1bb2d05cdcfa5",
+                "reference": "ea55d6effb7045587aebb886f1d1bb2d05cdcfa5",
+                "shasum": ""
+            },
+            "require": {
+                "swissup/module-breeze": "^2.24.4"
+            },
+            "type": "magento2-module",
+            "autoload": {
+                "files": [
+                    "registration.php"
+                ],
+                "psr-4": {
+                    "Swissup\\BreezeAmastyShopby\\": ""
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Amasty Improved Layered Navigation integration with Breeze Frontend",
+            "support": {
+                "issues": "https://github.com/breezefront/module-breeze-amasty-shopby/issues",
+                "source": "https://github.com/breezefront/module-breeze-amasty-shopby/tree/1.4.2"
+            },
+            "time": "2025-09-23T07:26:29+00:00"
+        },
+        {
             "name": "swissup/module-breeze-integrations",
             "version": "1.3.6",
             "source": {
@@ -30275,7 +30312,7 @@
     },
     "prefer-stable": true,
     "prefer-lowest": false,
-    "platform": {},
-    "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "platform": [],
+    "platform-dev": [],
+    "plugin-api-version": "2.2.0"
 }
