@@ -1,0 +1,406 @@
+@btn-disabled-color: #7C7C7C;
+@btn-disabled-color-dark: #474747;
+
+@btn-primary-max-width: 343px;
+@btn-primary-max-height: 45px + (@btn-border-width * 2);
+@btn-secondary-max-width: 343px;
+@btn-secondary-max-height: 45px + (@btn-border-width * 2);
+@btn-tertiary-max-width: 343px;
+@btn-tertiary-max-height: 17px;
+
+@btn-primary-max-width-s: 290px;
+@btn-primary-max-height-s: 41px + (@btn-border-width * 2);
+@btn-secondary-max-width-s: 290px;
+@btn-secondary-max-height-s: 41px + (@btn-border-width * 2);
+@btn-tertiary-max-width-s: 290px;
+@btn-tertiary-max-height-s: 17px;
+@btn-primary-max-width-xs: 290px;
+@btn-primary-max-height-xs: 35px + (@btn-border-width * 2);
+@btn-secondary-max-width-xs: 290px;
+@btn-secondary-max-height-xs: 35px + (@btn-border-width * 2);
+
+@btn-vertical-padding: 17px;
+@btn-horizontal-padding: 30px;
+@btn-vertical-padding-s: 15px;
+@btn-horizontal-padding-s: 26px;
+@btn-vertical-padding-xs: 12px;
+@btn-horizontal-padding-xs: 22px;
+
+@btn-letter-spacing: 2.12px;
+@btn-letter-spacing-s: 1.6px;
+
+@color-white: #FFF;
+@color-black-100: #000;
+
+// Variables normally extended in themes (using KL's as base):
+@btn-border-width: 2px;
+@btn-font-weight: 600;
+@btn-tertiary-underline-width: 2px;
+@btn-tertiary-underline-offset: 6px;
+
+// Partial copy of app/design/frontend/Katieloxton/default/web/css/source/_buttons.less
+
+// COMMON MIXINS
+.button-general-styling() {
+    box-sizing: border-box;
+    padding: @btn-vertical-padding @btn-horizontal-padding;
+    border-radius: 0;
+
+    font-size: 13px;
+    line-height: 13px;
+
+    font-weight: @btn-font-weight;
+    letter-spacing: @btn-letter-spacing;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: clip;
+
+    transition: background-color 0.250s ease-in-out, border-color 0.250s ease-in-out, color 0.250s ease-in-out;
+    cursor: pointer;
+
+    // To place ::before ::after <span> elements in a row
+    display: inline-flex;
+    justify-content: center;
+
+    span {
+        display: inline-block;
+        max-width: 100%;
+        min-height: 13px;
+        overflow: hidden;
+    }
+}
+
+.button-primary-styling() {
+    // Max-height so it doesn't get too big, min-height so it doesn't get squished due to lack of space
+    max-width: @btn-primary-max-width;
+    max-height: @btn-primary-max-height;
+    min-height: @btn-primary-max-height;
+
+    color: @color-white;
+    text-decoration: none;
+    background-color: @color-black-100;
+    border: @btn-border-width solid @color-black-100;
+
+    &.full-width {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    &:hover,
+    &.hover {
+        border: @btn-border-width solid @color-black-100;
+        color: @color-black-100;
+        background-color: transparent;
+    }
+
+    &:active,
+    &.active {
+        color: @color-white;
+        background-color: @color-black-100;
+        border: @btn-border-width solid @color-black-100;
+    }
+
+    &:disabled,
+    &.disabled {
+        border: @btn-border-width solid @btn-disabled-color;
+
+        color: @color-white;
+        background-color: @btn-disabled-color;
+    }
+}
+
+.button-primary-styling-inverse() {
+    color: @color-black-100;
+    background-color: @color-white;
+
+    &:hover,
+    &.hover {
+        color: @color-white;
+        background-color: transparent;
+        border: @btn-border-width solid @color-white;
+    }
+
+    &:active,
+    &.active {
+        color: @color-black-100;
+        background-color: @color-white;
+        border: @btn-border-width solid @color-black-100;
+    }
+
+    &:disabled,
+    &.disabled {
+        color: @btn-disabled-color-dark;
+        background-color: @color-black-100;
+        border: @btn-border-width solid @color-black-100;
+    }
+}
+
+.button-secondary-styling() {
+    max-width: @btn-secondary-max-width;
+    max-height: @btn-secondary-max-height;
+    min-height: @btn-secondary-max-height;
+
+    color: @color-black-100;
+    text-decoration: none;
+    background-color: transparent;
+    border: @btn-border-width solid @color-black-100;
+
+    &.full-width {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    &:hover,
+    &.hover {
+        color: @color-white;
+        background-color: @color-black-100;
+    }
+
+    &:active,
+    &.active {
+        color: @color-black-100;
+        background-color: @color-white;
+    }
+
+    &:disabled,
+    &.disabled {
+        color: @btn-disabled-color;
+        border: @btn-border-width solid @btn-disabled-color;
+    }
+}
+
+.button-secondary-styling-inverse() {
+    color: @color-white;
+    border: @btn-border-width solid @color-white;
+
+    &:hover,
+    &.hover {
+        color: @color-black-100;
+        background-color: @color-white;
+        border: @btn-border-width solid @color-black-100;
+    }
+
+    &:active,
+    &.active {
+        color: @color-black-100;
+        background-color: transparent;
+        border: @btn-border-width solid @color-black-100;
+    }
+
+    &:disabled,
+    &.disabled {
+        color: @btn-disabled-color-dark;
+        background-color: @color-black-100;
+        border: @btn-border-width solid @btn-disabled-color-dark;
+    }
+}
+
+.button-tertiary-styling() {
+    max-height: @btn-tertiary-max-height;
+    max-width: @btn-tertiary-max-width;
+    padding: 0 0 @btn-tertiary-underline-offset 0;
+
+    color: @color-black-100;
+    background-color: transparent;
+    border: 0;
+    border-bottom: @btn-tertiary-underline-width solid @color-black-100;
+    box-shadow: none;
+
+    &.full-width {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    &:hover,
+    &.hover {
+        border-bottom: @btn-tertiary-underline-width solid transparent;
+    }
+
+    &:active,
+    &.active {
+        border-bottom: @btn-tertiary-underline-width solid transparent;
+    }
+
+    &:disabled,
+    &.disabled {
+        color: @btn-disabled-color;
+        border-bottom: @btn-tertiary-underline-width solid @btn-disabled-color;
+    }
+}
+
+.button-tertiary-styling-inverse() {
+    color: @color-white;
+    border-bottom: @btn-tertiary-underline-width solid @color-white;
+
+    &:hover,
+    &.hover {
+        padding-bottom: @btn-tertiary-underline-offset + @btn-tertiary-underline-width;
+        border-bottom: 0;
+    }
+
+    &:active,
+    &.active {
+        padding-bottom: @btn-tertiary-underline-offset + @btn-tertiary-underline-width;
+        border-bottom: 0;
+    }
+
+    &:disabled,
+    &.disabled {
+        color: @btn-disabled-color-dark;
+        border-bottom: @btn-tertiary-underline-width solid @btn-disabled-color-dark;
+    }
+}
+
+// MEDIUM SCREEN MIXINS
+.button-general-styling-m() {
+    letter-spacing: @btn-letter-spacing-s;
+    span {
+        min-height: 11px;
+    }
+    &.full-width-s {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+.button-primary-styling-m() {
+    max-height: @btn-primary-max-height-s;
+    min-height: @btn-primary-max-height-s;
+    padding: @btn-vertical-padding-s @btn-horizontal-padding-s;
+    font-size: 11px;
+    line-height: 11px;
+    &:not(.full-width):not(.full-width-s) {
+        max-width: @btn-primary-max-width-s;
+    }
+}
+.button-secondary-styling-m() {
+    max-height: @btn-secondary-max-height-s;
+    min-height: @btn-secondary-max-height-s;
+    padding: @btn-vertical-padding-s @btn-horizontal-padding-s;
+    font-size: 11px;
+    line-height: 11px;
+    &:not(.full-width):not(.full-width-s) {
+        max-width: @btn-secondary-max-width-s;
+    }
+}
+.button-tertiary-styling-m() {
+    max-height: @btn-tertiary-max-height-s;
+    min-height: @btn-tertiary-max-height-s;
+    font-size: 11px;
+    line-height: 11px;
+    &:not(.full-width):not(.full-width-s) {
+        max-width: @btn-tertiary-max-width-s;
+    }
+}
+
+// SMALL SCREEN MIXINS (s - 768px)
+.button-primary-styling-s() {
+    padding: @btn-vertical-padding-xs @btn-horizontal-padding-xs;
+    max-height: @btn-primary-max-height-xs;
+    min-height: @btn-primary-max-height-xs;
+}
+.button-secondary-styling-s() {
+    padding: @btn-vertical-padding-xs @btn-horizontal-padding-xs;
+    max-height: @btn-secondary-max-height-xs;
+    min-height: @btn-secondary-max-height-xs;
+}
+
+// FOR PAGEBUILDER ELEMENTS
+
+// COMMON
+a.pagebuilder-button-primary,
+button.pagebuilder-button-primary,
+a.pagebuilder-button-secondary,
+button.pagebuilder-button-secondary,
+a.pagebuilder-button-tertiary,
+button.pagebuilder-button-tertiary,
+.hero-button,
+.slider-button,
+.category-button,
+a.btn,
+button.btn {
+    .button-general-styling();
+}
+
+.pagebuilder-button-primary,
+.btn-primary {
+    .button-primary-styling();
+
+    &.inverse {
+        .button-primary-styling-inverse();
+    }
+}
+.pagebuilder-button-secondary,
+.hero-button,
+.slider-button,
+.btn-secondary {
+    .button-secondary-styling();
+
+    &.inverse {
+        .button-secondary-styling-inverse();
+    }
+}
+.pagebuilder-button-tertiary,
+.category-button,
+.btn-tertiary {
+    .button-tertiary-styling();
+
+    &.inverse {
+        .button-tertiary-styling-inverse();
+    }
+}
+
+// MEDIUM SCREENS (m - 1024px)
+@media all and (max-width: 1024px) {
+    a.pagebuilder-button-primary,
+    button.pagebuilder-button-primary,
+    a.pagebuilder-button-secondary,
+    button.pagebuilder-button-secondary,
+    a.pagebuilder-button-tertiary,
+    button.pagebuilder-button-tertiary,
+    .hero-button,
+    .slider-button,
+    .category-button,
+    a.btn,
+    button.btn {
+        .button-general-styling-m();
+    }
+
+    a.pagebuilder-button-primary,
+    button.pagebuilder-button-primary,
+    .btn-primary {
+        .button-primary-styling-m();
+    }
+    a.pagebuilder-button-secondary,
+    button.pagebuilder-button-secondary,
+    .hero-button,
+    .slider-button,
+    .btn-secondary {
+        .button-secondary-styling-m();
+    }
+    a.pagebuilder-button-tertiary,
+    button.pagebuilder-button-tertiary,
+    .category-button,
+    .btn-tertiary {
+        .button-tertiary-styling-m();
+    }
+}
+
+// SMALL SCREENS (s - 768px)
+@media all and (max-width: 768px) {
+    a.pagebuilder-button-primary,
+    button.pagebuilder-button-primary,
+    .btn-primary {
+        .button-primary-styling-s();
+    }
+
+    a.pagebuilder-button-primary,
+    button.pagebuilder-button-primary,
+    .hero-button,
+    .slider-button {
+        .button-secondary-styling-s();
+    }
+}

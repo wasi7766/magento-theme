@@ -1,0 +1,76 @@
+//
+//  Common
+//  _____________________________________________
+
+& when (@media-common = true) {
+
+    // Icon Font
+    .lib-font-face(
+        @family-name: 'KL Icons',
+        @font-path: 'Pointeger_Components::fonts/kl-icon-font/fontello',
+        @font-weight: normal,
+        @font-style: normal
+    );
+
+    [class^="icon-"]:not([class^="icon-pagebuilder"]):not([class^="icon-admin-pagebuilder"]) {
+        line-height: 1;
+    }
+
+    [class^="icon-"]:not([class^="icon-pagebuilder"]):not([class^="icon-admin-pagebuilder"]):before,
+    [class*=" icon-"]:not([class*=" icon-pagebuilder"]):not([class*=" icon-admin-pagebuilder"]):before {
+        font-family: 'KL Icons' !important;
+        font-style: normal;
+        font-weight: normal;
+        font-variant: normal;
+        text-transform: none;
+        speak: none;
+        display: inline-block;
+        text-decoration: inherit;
+        text-align: center;
+        font-variant: normal;
+        text-transform: none;
+        line-height: 1;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Update this when adding a new icon */
+    .icon-ok:before { content: '\e800';}
+    .icon-export:before { content: '\f081';}
+    .icon-check-empty:before { content: '\f096';}
+    .icon-ok-squared:before { content: '\f14a';}
+    .icon-cancel:before { content: '\e801';}
+    .icon-facebook:before { content: '\e802';}
+    .icon-instagram:before { content: '\e803';}
+    .icon-location:before { content: '\e804';}
+    .icon-tiktok:before { content: '\e805'; }
+    .icon-pinterest:before { content: '\e806';}
+    .icon-ribbon:before { content: '\e807';}
+    .icon-wishlist_selected:before { content: '\e80a';}
+    .icon-share_arrow:before { content: '\e80b';}
+    .icon-van:before { content: '\e80c';}
+    .icon-wishlist_unselected:before { content: '\e80d';}
+    .icon-star:before { content: '\e80f';}
+    .icon-plus:before { content: '\e813';}
+    .icon-minus:before { content: '\e814';}
+    .icon-up-open-1:before { content: '\e815';}
+    .icon-down-open-1:before { content: '\e816';}
+    .icon-down-open-big:before { content: '\e817';}
+    .icon-up-open-big:before { content: '\e818';}
+    .icon-left-open-1:before { content: '\e819';}
+    .icon-right-open-1:before { content: '\e81a';}
+    .icon-wishlist-hollow:before { content: '\e81c';}
+    .icon-wishlist-full:before { content: '\e81d';}
+    .icon-tick:before { content: '\e81e';}
+    .icon-upload:before { content: '\e828';}
+    .icon-chevron-left-thin:before { content: '\e829';}
+    .icon-chevron-right-thin:before { content: '\e830';}
+    .icon-user:before { content: '\e831';}
+    .icon-search:before { content: '\e832';}
+    .icon-heart:before { content: '\e833';}
+    .icon-heart-fill:before { content: '\e834';}
+    .icon-bag:before { content: '\e835';}
+    .icon-bag-fill:before { content: '\e836';}
+    .icon-personalise:before { content: '\e837';}
+
+}

@@ -1,0 +1,22 @@
+<!--master.html-->
+<div attr="data.main.attributes" ko-style="data.main.style" css="data.main.css">
+    <div class="accordion-wrapper" data-content="true">
+        <div if="data.container.css"
+             attr="data.container.attributes"
+             ko-style="data.container.style"
+             css="data.container.css"
+             class="accordion-container">
+            <h3 if="data.accordion_title.html"
+                class="accordion-title"
+                data-element="accordion_title"
+                html="data.accordion_title.html">
+            </h3>
+            <div class="accordion-item-container" each="contentType.getChildren()"
+                 data-bind="sortableChildren: getSortableOptions()">
+                <with args="content">
+                    <render args="template"></render>
+                </with>
+            </div>
+        </div>
+    </div>
+</div>

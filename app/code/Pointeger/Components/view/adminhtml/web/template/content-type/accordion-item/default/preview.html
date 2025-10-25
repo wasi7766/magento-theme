@@ -1,0 +1,24 @@
+<div if="!data.accordion_item_title.html()" attr="data.main.attributes" css="data.main.css" ko-style="data.main.style"
+     event="{ mouseover: onMouseOver, mouseout: onMouseOut }, mouseoverBubble: false"
+     class="pointeger-accordion-item-preview">
+    <p>Preview</p>
+    <render args="getOptions().template"></render>
+</div>
+<div if="data.accordion_item_title.html"
+     attr="data.main.attributes" css="data.main.css" ko-style="data.main.style"
+     class="accordion-item"
+     data-role="collapsible"
+     event="{ mouseover: onMouseOver, mouseout: onMouseOut }, mouseoverBubble: false" data-role="collapsible"
+     attr="{id: 'accordion-item-' + id}">
+    <render args="getOptions().template"></render>
+    <div href="#" attr="{href: '#' + id}" data-role="title" class="title">
+        <div class="accordion-item-label">
+            <div class="main-label" data-element="accordion_item_title"
+                 html="data.accordion_item_title.html"></div>
+            <span class="product-accordion-title-arrow"></span>
+        </div>
+    </div>
+    <div if="data.accordion_item_description.html" class="data item content" attr="{id: id}" id="item1" data-role="content"
+         data-element="accordion_item_description" html="data.accordion_item_description.html" style="display:none">
+    </div>
+</div>

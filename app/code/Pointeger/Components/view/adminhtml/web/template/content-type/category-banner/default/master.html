@@ -1,0 +1,68 @@
+<!--master.html-->
+<div attr="data.main.attributes" ko-style="data.main.style" css="data.main.css">
+    <div data-content="true">
+        <div class="category-banner">
+            <a class="category-section section-1" data-bind="attr: { href: data.category_button_link_1.html() }">
+                <div class="hidden" data-element="category_button_link_1" html="data.category_button_link_1.html"></div>
+                <div if="data.category_visual_video_1.html">
+                    <video class="category-bg video" loop muted autoplay playsinline>
+                        <div class="video-src-hidden" data-element="category_visual_video_1" html="data.category_visual_video_1.html"></div>
+                        <source type="video/mp4"
+                                data-bind= "attr: { src: data.category_visual_video_1.html }">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div ifnot="data.category_visual_video_1.html">
+                    <picture if="data.category_visual_1.attributes().src" class="category-bg">
+                        <source media="(min-width:480px)"
+                                data-element="category_visual_1"
+                                data-bind="attr: { srcset: data.category_visual_1.attributes().src, src: data.category_visual_1.attributes().src, alt: data.category_visual_1.attributes().alt }">
+                        <img loading="lazy" attr="data.category_visual_mobile_1.attributes">
+                    </picture>
+                </div>
+
+                <span if="data.badge_text_1.html"
+                      class="g-badge" data-element="badge_text_1" html="data.badge_text_1.html"></span>
+                <h2 if="data.category_title_1.html"
+                    class="category-title" data-element="category_title_1" html="data.category_title_1.html"></h2>
+                <p if="data.category_lead_copy_1.html"
+                   class="category-lead" data-element="category_lead_copy_1" html="data.category_lead_copy_1.html"></p>
+                <button if="data.category_button_1.html"
+                        data-element="category_button_1"
+                        html="data.category_button_1.html"
+                        css="data.category_button_1.css"></button>
+            </a>
+            <a if="data.category_button_2.html" class="category-section section-2" data-bind="attr: { href: data.category_button_link_2.html() }">
+                <div class="hidden" data-element="category_button_link_2" html="data.category_button_link_2.html"></div>
+                <div if="data.category_visual_video_2.html">
+                    <video class="category-bg video" loop muted autoplay playsinline>
+                        <div class="video-src-hidden" data-element="category_visual_video_2" html="data.category_visual_video_2.html"></div>
+                        <source type="video/mp4"
+                                data-bind= "attr: { src: data.category_visual_video_2.html }">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div ifnot="data.category_visual_video_2.html">
+                    <picture if="data.category_visual_2.attributes().src" class="category-bg">
+                        <source media="(min-width:480px)"
+                                data-element="category_visual_2"
+                                data-bind="attr: { srcset: data.category_visual_2.attributes().src, src: data.category_visual_2.attributes().src, alt: data.category_visual_2.attributes().alt }">
+                        <img loading="lazy" attr="data.category_visual_mobile_2.attributes">
+                    </picture>
+                </div>
+
+                <span if="data.badge_text_2.html"
+                      class="g-badge" data-element="badge_text_2" html="data.badge_text_2.html"></span>
+                <h2 if="data.category_title_2.html"
+                    class="category-title" data-element="category_title_2" html="data.category_title_2.html"></h2>
+                <p if="data.category_lead_copy_2.html"
+                   class="category-lead" data-element="category_lead_copy_2" html="data.category_lead_copy_2.html"></p>
+                <button if="data.category_button_2.html"
+                        class="category-button"
+                        data-element="category_button_2"
+                        html="data.category_button_2.html"
+                        css="data.category_button_2.css"></button>
+            </a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,140 @@
+<!-- preview.html -->
+<div attr="data.main.attributes"
+     ko-style="data.main.style"
+     class="pagebuilder-content-type"
+     css="data.main.css"
+     event="{ mouseover: onMouseOver, mouseout: onMouseOut }, mouseoverBubble: false">
+    <render args="getOptions().template" ></render>
+    <div class="mobile-mini-menu-wrapper labels-images" data-content="true">
+        <div if="data.title_text.html" class="mobile-mini-menu-title-container">
+            <h2 data-element="title_text" data-bind="liveEdit: { field: 'title_text' }" html="data.title_text.html"></h2>
+        </div>
+        <div class="labels-outer-container">
+            <div class="labels-inner-container">
+                <div ifnot="data.image_1.attributes().src">
+                    Images together with labels will appear only when you add an image source
+                </div>
+                <div class="mini-menu-image-label-container">
+                    <div class="mini-menu-image-container">
+                        <a data-bind="attr: { href: data.label_1.attributes().href }">
+                            <img class="mini-menu-image" data-element="image_1" loading="lazy" attr="data.image_1.attributes">
+                        </a>
+                    </div>
+                    <div class="mobile-mini-menu-label"
+                         if="data.label_1.html">
+                        <a class="label-link"
+                           data-element="label_1"
+                           attr="data.label_1.attributes"
+                           data-bind="liveEdit: { field: 'label_1' }"
+                           html="data.label_1.html"></a>
+                    </div>
+                </div>
+                <div if="data.image_2.attributes().src" class="mini-menu-image-label-container">
+                    <div class="mini-menu-image-container">
+                        <a data-bind="attr: { href: data.label_2.attributes().href }">
+                            <img class="mini-menu-image" data-element="image_2" loading="lazy" attr="data.image_2.attributes">
+                        </a>
+                    </div>
+                    <div class="mobile-mini-menu-label"
+                         if="data.label_2.html">
+                        <a class="label-link"
+                           data-element="label_2"
+                           attr="data.label_2.attributes"
+                           data-bind="liveEdit: { field: 'label_2' }"
+                           html="data.label_2.html"></a>
+                    </div>
+                </div>
+                <div if="data.image_3.attributes().src" class="mini-menu-image-label-container">
+                    <div class="mini-menu-image-container">
+                        <a data-bind="attr: { href: data.label_3.attributes().href }">
+                            <img class="mini-menu-image" data-element="image_3" loading="lazy" attr="data.image_3.attributes">
+                        </a>
+                    </div>
+                    <div class="mobile-mini-menu-label"
+                         if="data.label_3.html">
+                        <a class="label-link"
+                           data-element="label_3"
+                           attr="data.label_3.attributes"
+                           data-bind="liveEdit: { field: 'label_3' }"
+                           html="data.label_3.html"></a>
+                    </div>
+                </div>
+                <div if="data.image_4.attributes().src" class="mini-menu-image-label-container">
+                    <div class="mini-menu-image-container">
+                        <a data-bind="attr: { href: data.label_4.attributes().href }">
+                            <img class="mini-menu-image" data-element="image_4" loading="lazy" attr="data.image_4.attributes">
+                        </a>
+                    </div>
+                    <div class="mobile-mini-menu-label"
+                         if="data.label_4.html">
+                        <a class="label-link"
+                           data-element="label_4"
+                           attr="data.label_4.attributes"
+                           data-bind="liveEdit: { field: 'label_4' }"
+                           html="data.label_4.html"></a>
+                    </div>
+                </div>
+                <div if="data.image_5.attributes().src" class="mini-menu-image-label-container">
+                    <div class="mini-menu-image-container">
+                        <a data-bind="attr: { href: data.label_5.attributes().href }">
+                            <img class="mini-menu-image" data-element="image_5" loading="lazy" attr="data.image_5.attributes">
+                        </a>
+                    </div>
+                    <div class="mobile-mini-menu-label"
+                         if="data.label_5.html">
+                        <a class="label-link"
+                           data-element="label_5"
+                           attr="data.label_5.attributes"
+                           data-bind="liveEdit: { field: 'label_5' }"
+                           html="data.label_5.html"></a>
+                    </div>
+                </div>
+                <div if="data.image_6.attributes().src" class="mini-menu-image-label-container">
+                    <div class="mini-menu-image-container">
+                        <a data-bind="attr: { href: data.label_6.attributes().href }">
+                            <img class="mini-menu-image" data-element="image_6" loading="lazy" attr="data.image_6.attributes">
+                        </a>
+                    </div>
+                    <div class="mobile-mini-menu-label"
+                         if="data.label_6.html">
+                        <a class="label-link"
+                           data-element="label_6"
+                           attr="data.label_6.attributes"
+                           data-bind="liveEdit: { field: 'label_6' }"
+                           html="data.label_6.html"></a>
+                    </div>
+                </div>
+                <div if="data.image_7.attributes().src" class="mini-menu-image-label-container">
+                    <div class="mini-menu-image-container">
+                        <a data-bind="attr: { href: data.label_7.attributes().href }">
+                            <img class="mini-menu-image" data-element="image_7" loading="lazy" attr="data.image_7.attributes">
+                        </a>
+                    </div>
+                    <div class="mobile-mini-menu-label"
+                         if="data.label_7.html">
+                        <a class="label-link"
+                           data-element="label_7"
+                           attr="data.label_7.attributes"
+                           data-bind="liveEdit: { field: 'label_7' }"
+                           html="data.label_7.html"></a>
+                    </div>
+                </div>
+                <div if="data.image_8.attributes().src" class="mini-menu-image-label-container">
+                    <div class="mini-menu-image-container">
+                        <a data-bind="attr: { href: data.label_8.attributes().href }">
+                            <img class="mini-menu-image" data-element="image_8" loading="lazy" attr="data.image_8.attributes">
+                        </a>
+                    </div>
+                    <div class="mobile-mini-menu-label"
+                         if="data.label_8.html">
+                        <a class="label-link"
+                           data-element="label_8"
+                           attr="data.label_8.attributes"
+                           data-bind="liveEdit: { field: 'label_8' }"
+                           html="data.label_8.html"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

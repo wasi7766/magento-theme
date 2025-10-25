@@ -1,0 +1,123 @@
+@import "../../_core_colours.less";
+@import "../../_typography.less";
+// General
+.accordion-wrapper {
+    .accordion-container {
+        .accordion-title{
+            text-align: center;
+        }
+        .accordion-item-container {
+            border-bottom: 1px solid #e4e4e4;
+            padding-top: 16px;
+
+            &:first-of-type {
+                border-top: 1px solid #e4e4e4;
+            }
+
+            &.opened-tab {
+                padding-bottom: 32px;
+
+                .content {
+                    opacity: 1;
+                }
+
+                .title {
+                    .accordion-item-label {
+                        padding-bottom: 32px;
+                    }
+                }
+            }
+
+            &.closed-tab {
+                .content {
+                    opacity: 0;
+                }
+            }
+
+            .title {
+                .product-accordion-title-arrow {
+                    transition: transform 0.4s ease;
+                }
+
+                &[aria-selected="true"] {
+                    .product-accordion-title-arrow {
+                        transform: rotate(180deg);
+                    }
+                }
+            }
+
+            .content {
+                font-size: 14px;
+                transition: opacity 0.4s ease;
+
+                a {
+                    color: inherit;
+                }
+
+                h5 {
+                    margin: 20px 0 5px;
+                    text-transform: uppercase;
+                    color: #666666;
+
+                    &:first-of-type {
+                        margin-top: 2px;
+                    }
+                }
+            }
+
+            .accordion-item-label {
+                color: black;
+
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 600;
+                line-height: 140%; // 19.6px
+                letter-spacing: 1.33px;
+                text-transform: uppercase;
+                display: flex;
+                justify-content: space-between;
+                width: 100%;
+                padding-bottom: 16px;
+                transition: padding 0.4s ease;
+                cursor: pointer;
+
+                .main-label {
+                    display: flex;
+                    align-items: center;
+                    line-height: unset;
+                    margin: auto 0;
+                }
+
+                .product-accordion-title-arrow {
+                    font-size: 15px;
+                    display: inline-block;
+                    margin-right: 10px;
+                    transition: transform 0.4s ease;
+
+                    &:before {
+                        font-family: 'KL Icons';
+                        content: '\e817';
+                    }
+                }
+            }
+
+            a[aria-selected="true"] {
+                .accordion-item-label {
+                    .product-accordion-title-arrow {
+                        transform: rotate(180deg);
+                        -ms-transform: rotate(180deg);
+                    }
+                }
+            }
+        }
+        .pointeger-accordion-item-preview{
+            padding: 10px;
+            margin: 5px;
+            background: lightgrey;
+            & > p {
+                margin: 0 0 0 20px;
+            }
+        }
+    }
+
+}

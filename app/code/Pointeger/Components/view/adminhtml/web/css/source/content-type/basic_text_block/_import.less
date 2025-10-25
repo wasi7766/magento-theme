@@ -1,0 +1,105 @@
+@import "../../_core_colours.less";
+@import "../../_typography.less";
+//
+//  Backend preview styles
+//  _____________________________________________
+& when (@media-common = true) {
+    .pagebuilder-content-type-wrapper {
+        height: 100%;
+        .pagebuilder-basic-text-block {
+            height: 100%;
+            padding: 0 24px;
+
+            .basic-text-block-wrapper {
+                height: 100%;
+                width: 100%;
+                max-width: 1440px;
+                margin: 0 auto;
+                padding: 48px 24px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                background-color: #F9F9F9;
+                gap: 48px;
+
+                .basic-text-block-title-container {
+                    .basic-text-block-title {
+                        margin: 0;
+
+                        color: @color-black;
+                        font-size: 18px;
+
+                        font-weight: 600;
+                        text-transform: uppercase;
+                        line-height: 25px;
+                        letter-spacing: 2.16px;
+                        word-wrap: break-word
+                    }
+                }
+
+                .basic-text-block-paragraph-container {
+                    max-width: 632px;
+
+                    .basic-text-block-paragraph {
+                        margin: 0;
+
+                        .typography-body();
+                        white-space: break-spaces;
+                        text-align: center;
+                    }
+                }
+
+                .basic-text-block-button-container {
+                    a {
+                        margin: 0;
+                    }
+                }
+
+                &.jj-styling-basic-text-block {
+                    .basic-text-block-title-container {
+                        .basic-text-block-title {
+                            letter-spacing: 3.24px;
+                            font-weight: 600;
+                        }
+                    }
+
+                    //Add preview styling even though button look will depend on website where it's seen
+                    .pagebuilder-button-primary {
+                        border-width: 1px;
+                        font-weight: 600;
+                    }
+
+                    .pagebuilder-button-secondary {
+                        border-width: 1px;
+                        font-weight: 600;
+                    }
+
+                    .pagebuilder-button-tertiary {
+                        border-bottom-width: 1px;
+                        font-weight: 600;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Mobile
+.media-width(@extremum, @break) when (@extremum = 'max') and (@break = @screen__s) {
+    .pagebuilder-content-type-wrapper {
+        .pagebuilder-basic-text-block {
+            padding: 0 16px;
+
+            .basic-text-block-wrapper {
+                padding: 48px 16px;
+                gap: 32px;
+
+                .basic-text-block-paragraph-container {
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+}
+

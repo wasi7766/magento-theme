@@ -1,0 +1,82 @@
+<!--master.html-->
+<div attr="data.main.attributes" ko-style="data.main.style" css="data.main.css">
+    <div class="image-text-wrapper" data-content="true">
+        <div if="data.container.css"
+             attr="data.container.attributes"
+             ko-style="data.container.style"
+             css="data.container.css"
+             class="image-text-container">
+            <div class="image-text">
+                <h2 class="title img-text-title" if="data.main_title.html" data-element="main_title" html="data.main_title.html"></h2>
+                <div class="pagination-logos">
+                    <div class="img-text-wrapper">
+                        <div class="img-text-item item-1" if="data.image_text_video_1.html() || data.logo_image_1.attributes().src || data.title_1.html() || data.description_1.html()">
+                            <a data-element="image_link_1"
+                               data-bind="attr: { href: data.image_link_1.attributes().href ? data.image_link_1.attributes().href : 'javascript:void(0)'}">
+                                <video if="data.image_text_video_1.attributes().src"
+                                       class="image-text video" loop muted autoplay playsinline>
+                                    <source type="video/mp4" data-element="image_text_video_1" data-bind="attr: { src: data.image_text_video_1.attributes().src }">
+                                    Your browser does not support the video tag.
+                                </video>
+                                <img loading="lazy"  data-element="logo_image_1"
+                                      data-bind="attr: {src: data.logo_image_1.attributes().src, alt: data.logo_image_1.attributes().alt }">
+                                <p if="data.title_1.html" class="title" data-element="title_1"
+                                   html="data.title_1.html"></p>
+                                <p if="data.description_1.html" class="description" data-element="description_1"
+                                   html="data.description_1.html"></p>
+                            </a>
+                        </div>
+                        <div class="img-text-item item-2" if="data.image_text_video_2.html() || data.logo_image_2.attributes().src || data.title_2.html() || data.description_2.html()">
+                            <a data-element="image_link_2"
+                               data-bind="attr: { href: data.image_link_2.attributes().href ? data.image_link_2.attributes().href : 'javascript:void(0)'}">
+                                <video if="data.image_text_video_2.attributes().src" class="image-text video" loop muted autoplay
+                                       playsinline>
+                                    <source type="video/mp4" data-element="image_text_video_2" data-bind="attr: { src: data.image_text_video_2.attributes().src }">
+                                    Your browser does not support the video tag.
+                                </video>
+                                <img loading="lazy" data-element="logo_image_2"
+                                     data-bind="attr: { src: data.logo_image_2.attributes().src, alt: data.logo_image_2.attributes().alt }">
+                                <p if="data.title_2.html" class="title" data-element="title_2"
+                                   html="data.title_2.html"></p>
+                                <p if="data.description_2.html" class="description" data-element="description_2"
+                                   html="data.description_2.html"></p>
+                            </a>
+                        </div>
+                        <div class="img-text-item item-3"  if="data.image_text_video_3.html() || data.logo_image_3.attributes().src || data.title_3.html() || data.description_3.html()">
+                            <a data-element="image_link_3"
+                               data-bind="attr: { href: data.image_link_3.attributes().href ? data.image_link_3.attributes().href : 'javascript:void(0)'}">
+                                <video if="data.image_text_video_3.attributes().src"
+                                       class="image-text video" loop muted autoplay playsinline>
+                                    <source type="video/mp4" data-element="image_text_video_3" data-bind="attr: { src: data.image_text_video_3.attributes().src }">
+                                    Your browser does not support the video tag.
+                                </video>
+                                <img loading="lazy" data-element="logo_image_3"
+                                     data-bind="attr: { srcset: data.logo_image_3.attributes().src, src: data.logo_image_3.attributes().src, alt: data.logo_image_3.attributes().alt }">
+                                <p if="data.title_3.html" class="title" data-element="title_3"
+                                   html="data.title_3.html"></p>
+                                <p if="data.description_3.html" class="description" data-element="description_3"
+                                   html="data.description_3.html"></p>
+                            </a>
+                        </div>
+                        <div class="img-text-item item-4" if="data.image_text_video_4.html() || data.logo_image_4.attributes().src || data.title_4.html() || data.description_4.html()">
+                            <a data-element="image_link_4"
+                               data-bind="attr: { href: data.image_link_4.attributes().href ? data.image_link_4.attributes().href : 'javascript:void(0)'}">
+                                <video if="data.image_text_video_4.attributes().src"
+                                       class="image-text video" loop muted autoplay playsinline>
+                                    <source type="video/mp4" data-element="image_text_video_4" data-bind="attr: { src: data.image_text_video_4.attributes().src }">
+                                    Your browser does not support the video tag.
+                                </video>
+                                <img loading="lazy" data-element="logo_image_4"
+                                        data-bind="attr: { src: data.logo_image_4.attributes().src, alt: data.logo_image_4.attributes().alt }">
+                                <p if="data.title_4.html" class="title" data-element="title_4"
+                                   html="data.title_4.html"></p>
+                                <p if="data.description_4.html" class="description" data-element="description_4"
+                                   html="data.description_4.html"></p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

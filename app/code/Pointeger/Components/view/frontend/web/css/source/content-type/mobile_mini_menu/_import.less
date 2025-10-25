@@ -1,0 +1,198 @@
+@import "../../_core_colours.less";
+@import "../../_typography.less";
+
+// Variables
+@mini-menu-image-width: 142px;
+
+// Bigger than mobile (>768px)
+@media all and (min-width: @screen__s) {
+    div[data-content-type="pointeger_mobileminimenu"] {
+        display: none;
+    }
+}
+
+// Mobile (<=768px)
+@media all and (max-width: @screen__s) {
+    div[data-appearance="labels-only"] {
+        min-height: 112px;
+    }
+    div[data-appearance="labels-images"] {
+        min-height: 238px;
+    }
+    .mobile-mini-menu-wrapper {
+        width: 100vw;
+        padding: 16px 0;
+        margin: 0 -16px;
+        position: absolute;
+        left: 16px;
+
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        .mobile-mini-menu-title-container {
+            margin-left: 16px;
+
+            h2 {
+                color: black;
+                font-size: 14px;
+
+                font-weight: 600;
+                text-transform: uppercase;
+                line-height: 19.60px;
+                letter-spacing: 1.68px;
+                margin: 0;
+            }
+        }
+
+        .labels-outer-container {
+            max-width: 100%;
+            overflow: hidden;
+
+            .labels-inner-container {
+                display: flex;
+                overflow-x: scroll;
+                scroll-snap-type: x mandatory;
+
+                // Remove scrollbars
+                -ms-overflow-style: none; /* IE and Edge */
+                scrollbar-width: none; /* Firefox */
+                &::-webkit-scrollbar {
+                    display: none; /* WebKit Browsers (Chrome, Safari) */
+                }
+
+                .mobile-mini-menu-label {
+                    scroll-snap-align: start;
+
+                    .label-link {
+                        display: inline-block;
+                        .typography-label(@type: medium);
+                        line-height: 12px;
+                        font-weight: 500;
+                        text-transform: uppercase;
+                        text-decoration: none;
+                    }
+                }
+
+                & > div:last-child {
+                    padding-right: 16px;
+                }
+            }
+        }
+
+        // For the labels-only appearance
+        &.labels-only {
+            .labels-outer-container {
+                .labels-inner-container {
+                    .mobile-mini-menu-label {
+                        margin-left: 10px;
+                        scroll-margin-left: 20px;
+
+                        &:first-child {
+                            padding-left: 16px;
+                            margin-left: 0;
+                        }
+
+                        .label-link {
+                            border: 1px solid #E5E5E5;
+                            padding: 14px 16px;
+                            text-wrap: nowrap;
+                            white-space: nowrap;
+                        }
+                    }
+                }
+            }
+        }
+
+        // For the labels-images appearance
+        &.labels-images {
+            .labels-outer-container {
+                .labels-inner-container {
+                    .mini-menu-image-label-container {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 10px;
+                        margin-left: 10px;
+                        scroll-margin-left: 20px;
+                        overflow: hidden;
+                        scroll-snap-align: start;
+                        min-width: @mini-menu-image-width;
+                        max-width: @mini-menu-image-width;
+
+                        &:first-child {
+                            padding-left: 16px;
+                            margin-left: 0;
+                        }
+
+                        &:first-child,
+                        &:last-child {
+                            min-width: @mini-menu-image-width + 16;
+                            max-width: @mini-menu-image-width + 16;
+                        }
+
+                        .mini-menu-image-container {
+                            a {
+                                text-decoration: none;
+                                display: block;
+                                font-size: 0;
+
+                                .mini-menu-image {
+                                    height: auto;
+                                    width: @mini-menu-image-width;
+                                }
+                            }
+                        }
+
+                        .mobile-mini-menu-label {
+                            width: 100%;
+                            display: flex;
+
+                            .label-link {
+                                .typography-label(@type: medium);
+                                font-weight: 600;
+                                line-height: 12px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        &.jj-styling-mobile-mini-menu {
+            .mobile-mini-menu-title-container {
+                h2 {
+                    font-weight: 500;
+                }
+            }
+
+            &.labels-only {
+                .labels-outer-container {
+                    .labels-inner-container {
+                        .mobile-mini-menu-label {
+                            .label-link {
+                                letter-spacing: 0.60px;
+                                font-weight: 500;
+                            }
+                        }
+                    }
+                }
+            }
+
+            &.labels-images {
+                .labels-outer-container {
+                    .labels-inner-container {
+                        .mini-menu-image-label-container {
+                            .mobile-mini-menu-label {
+                                .label-link {
+                                    font-weight: 500;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+

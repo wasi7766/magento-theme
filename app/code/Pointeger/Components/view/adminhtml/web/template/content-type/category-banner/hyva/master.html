@@ -1,0 +1,91 @@
+<!--master.html-->
+<div attr="data.main.attributes" ko-style="data.main.style" css="data.main.css">
+    <div data-content="true">
+        <div class="flex flex-col p-0 md:flex-row md:px-6 max-w-480 md:h-157.5 gap-6 my-5 mx-auto">
+            <a class="relative flex md:flex-1 flex-col items-center justify-end h-79.25 md:h-157.5 grow no-underline opacity-100 hover:opacity-80 duration-100"
+               data-bind="attr: { href: data.category_button_link_1.html() }">
+                <div class="hidden" data-element="category_visual_1" attr="data.category_visual_1.attributes"></div>
+                <div class="hidden" data-element="category_button_link_1" html="data.category_button_link_1.html"></div>
+                <div if="data.category_visual_video_1.html">
+                    <video class="lozad absolute top-0 left-0 w-full h-56 md:h-131 object-cover" data-bind="attr: { poster: data.category_visual_1.attributes().src }"
+                           preload="metadata" loop muted autoplay playsinline>
+                        <div class="hidden" data-element="category_visual_video_1" html="data.category_visual_video_1.html"></div>
+                        <source class="w-full h-full object-cover"
+                                type="video/mp4"
+                                data-bind= "attr: { 'data-src': data.category_visual_video_1.html }">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div ifnot="data.category_visual_video_1.html">
+                    <div class="hidden" data-element="category_visual_mobile_1" attr="data.category_visual_mobile_1.attributes"></div>
+                    <picture if="data.category_visual_1.attributes().src" class="pb lozad absolute top-0 left-0 w-full h-56 md:h-131"
+                             data-bind="attr: { 'data-alt': data.category_visual_1.attributes().alt }">
+                        <source media="(min-width:767px)"
+                                data-bind="attr: { srcset: data.category_visual_1.attributes().src }">
+                        <source media="(min-width:1px)"
+                                data-bind="attr: { srcset: data.category_visual_mobile_1.attributes().src }"
+                                data-class="w-full h-full object-cover">
+                    </picture>
+                </div>
+
+                <span if="data.badge_text_1.html"
+                      class="absolute top-4 left-4 bg-secondary p-2 text-pagebuilder-button-l uppercase"
+                      data-element="badge_text_1"
+                      html="data.badge_text_1.html"></span>
+                <h2 if="data.category_title_1.html"
+                    class="relative mb-0.5 px-4 md:px-0 -z-10 max-w-85.75 md:max-w-113.75 text-pagebuilder-h2-s md:text-pagebuilder-hero-s uppercase"
+                    data-element="category_title_1"
+                    html="data.category_title_1.html"></h2>
+                <p if="data.category_lead_copy_1.html"
+                   class="relative mb-4 px-4 md:px-0 -z-10 max-w-85.75 md:max-w-113.75 text-center text-pagebuilder-body-s md:text-pagebuilder-body-l text-gray-800"
+                   data-element="category_lead_copy_1"
+                   html="data.category_lead_copy_1.html"></p>
+                <button if="data.category_button_1.html"
+                        data-element="category_button_1"
+                        html="data.category_button_1.html"
+                        css="data.category_button_1.css"></button>
+            </a>
+            <a if="data.category_button_2.html"
+               class="relative flex md:flex-1 flex-col items-center justify-end h-79.25 md:h-157.5 grow no-underline opacity-100 hover:opacity-80 duration-100"
+               data-bind="attr: { href: data.category_button_link_2.html() }">
+                <div class="hidden" data-element="category_visual_2" attr="data.category_visual_2.attributes"></div>
+                <div class="hidden" data-element="category_button_link_2" html="data.category_button_link_2.html"></div>
+                <div if="data.category_visual_video_2.html">
+                    <video class="lozad absolute top-0 left-0 w-full h-56 md:h-131 object-cover" data-bind="attr: { poster: data.category_visual_2.attributes().src }"
+                           preload="metadata" loop muted autoplay playsinline>
+                        <div class="hidden" data-element="category_visual_video_2" html="data.category_visual_video_2.html"></div>
+                        <source class="w-full h-full object-cover"
+                                type="video/mp4"
+                                data-bind= "attr: { 'data-src': data.category_visual_video_2.html }">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div ifnot="data.category_visual_video_2.html">
+                    <div class="hidden" data-element="category_visual_mobile_2" attr="data.category_visual_mobile_2.attributes"></div>
+                    <picture if="data.category_visual_2.attributes().src" class="pb lozad absolute top-0 left-0 w-full h-56 md:h-131"
+                             data-bind="attr: { 'data-alt': data.category_visual_2.attributes().alt }">
+                        <source media="(min-width:767px)"
+                                data-bind="attr: { srcset: data.category_visual_2.attributes().src }">
+                        <source media="(min-width:1px)"
+                                data-bind="attr: { srcset: data.category_visual_mobile_2.attributes().src }"
+                                data-class="w-full h-full object-cover">
+                    </picture>
+                </div>
+
+                <span if="data.badge_text_2.html"
+                      class="absolute top-4 left-4 bg-secondary p-2 text-pagebuilder-button-l uppercase"
+                      data-element="badge_text_2" html="data.badge_text_2.html"></span>
+                <h2 if="data.category_title_2.html"
+                    class="relative mb-0.5 px-4 md:px-0 -z-10 max-w-85.75 md:max-w-113.75 text-pagebuilder-h2-s md:text-pagebuilder-hero-s uppercase" data-element="category_title_2" html="data.category_title_2.html"></h2>
+                <p if="data.category_lead_copy_2.html"
+                   class="relative mb-4 px-4 md:px-0 -z-10 max-w-85.75 md:max-w-113.75 text-center text-pagebuilder-body-s md:text-pagebuilder-body-l text-gray-800"
+                   data-element="category_lead_copy_2"
+                   html="data.category_lead_copy_2.html"></p>
+                <button if="data.category_button_2.html"
+                        data-element="category_button_2"
+                        html="data.category_button_2.html"
+                        css="data.category_button_2.css"></button>
+            </a>
+        </div>
+    </div>
+</div>

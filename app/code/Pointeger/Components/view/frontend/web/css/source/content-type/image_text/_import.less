@@ -1,0 +1,198 @@
+@import "../../_core_colours.less";
+@import "../../_typography.less";
+div[data-content-type="row"]:has(.image-text-wrapper) {
+    max-width: 1920px;
+    margin: 0 auto 20px auto;
+}
+div[data-content-type="pointeger_image_text"] {
+    width: 100%;
+    padding: 0 24px;
+
+    .image-text-wrapper {
+
+        .image-text-container {
+
+            &.jj-styling-image-text {
+                .image-text {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+
+                    .img-text-title {
+                        margin: 32px 0;
+                        text-transform: uppercase;
+                        font-weight: 500;
+                        font-size: 18px;
+                        line-height: 25.2px;
+                        letter-spacing: 3.24px;
+                        color: #000000;
+                    }
+                }
+            }
+
+            .image-text {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                .img-text-title {
+                    margin: 32px 0;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    font-size: 18px;
+                    line-height: 25.2px;
+                    letter-spacing: 2.16px;
+                    color: #000000;
+
+                }
+
+                .pagination-logos {
+                    max-width: 100%;
+                    overflow: hidden;
+
+                    .img-text-wrapper {
+                        display: flex;
+                        align-items: flex-start;
+                        justify-content: space-between;
+                        gap: 7.5px;
+                        padding: 0 0 20px 0;
+                        overflow: hidden;
+
+                        .img-text-item {
+                            width: 100% ;
+                            min-width: 250px;
+
+                            a {
+                                text-decoration: none;
+                                display: flex;
+                                flex-direction: column;
+
+                                .title {
+                                    line-height: 22.4px;
+                                    margin-top: 24px;
+                                    color: #000000;
+                                    font-size: 16px;
+                                    font-weight: 500;
+                                    margin-bottom: unset;
+                                    margin-right: 24px;
+                                    white-space: nowrap;
+                                    display: -webkit-box;
+                                    -webkit-line-clamp: 1;
+                                    -webkit-box-orient: vertical;
+                                    overflow: hidden;
+                                    max-width: 80%;
+                                    letter-spacing: 0.16px;
+                                    text-align: left;
+                                }
+
+                                .description {
+                                    margin-top: 16px;
+                                    max-height: 75px;
+                                    overflow: hidden;
+                                    color: #666666;
+                                    margin-right: 24px;
+                                    margin-bottom: unset;
+                                    line-height: 19.6px;
+                                    text-align: left;
+                                }
+
+                                &:not(:has(.title)) .description {
+                                    margin-top: 24px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    &:has(.image-text-wrapper) {
+        max-width: 1920px;
+        margin: 0 auto;
+        padding: unset;
+
+    }
+}
+
+@media only screen and (max-width: @screen__l) {
+    div[data-content-type="row"] {
+        div[data-content-type="pointeger_image_text"] {
+            .image-text-wrapper {
+                .image-text-container {
+                    .image-text {
+                        .pagination-logos {
+                            .img-text-wrapper {
+                                max-width: 100%;
+                                overflow: scroll;
+
+                                .img-text-item {
+                                    min-width: 255px;
+                                    width: 255px;
+
+                                    .title {
+                                        font-size: 14px;
+                                    }
+
+                                    .description {
+                                        font-size: 13px;
+                                    }
+                                }
+                                &::-webkit-scrollbar {
+                                    background: transparent;
+                                    width: 0;
+                                }
+                                &:not(.item-4){
+                                    .img-text-item{
+                                        width: 100% ;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media only screen and (max-width: @screen__m) {
+    div[data-content-type="row"] {
+        div[data-content-type="pointeger_image_text"] {
+            .image-text-wrapper {
+                .image-text-container {
+                    .image-text {
+                        .title.img-text-title{
+                            font-size: 14px;
+                            line-height: 19.6px;
+                            margin: 56px 0 20px 0;
+                        }
+                        .pagination-logos {
+                            .img-text-wrapper {
+                                div.img-text-item {
+
+                                    .title {
+                                        line-height: 19.6px;
+                                        font-size: 14px ;
+                                        margin-top: 16px ;
+                                        letter-spacing: 0.14px;
+                                    }
+
+                                    .description {
+                                        font-size: 13px;
+                                    }
+                                    &:has(:not(.title)) .description{
+                                        margin-top: 16px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+

@@ -1,0 +1,79 @@
+<!--master.html-->
+<div attr="data.main.attributes" ko-style="data.main.style" css="data.main.css">
+    <div class="category-block-wrapper" data-content="true">
+        <h2 if="data.categoryblock_region_title.html"
+            class="categoryblock-region-title" data-element="categoryblock_region_title" html="data.categoryblock_region_title.html"></h2>
+        <div class="categoryblock-banner swiper">
+            <div class="swiper-wrapper">
+                <div class="categoryblock-section section-1 swiper-slide">
+                    <a class="image-wrapper" data-bind="attr: { href: data.category_1_url.html() ? data.category_1_url.html() : '/' + data.category_1.html() }">
+                        <div class="hidden" data-element="category_1" html="data.category_1.html"></div>
+                        <div class="hidden" data-element="category_1_url" html="data.category_1_url.html"></div>
+                        <picture if="data.categoryblock_visual_1.attributes().src" class="categoryblock-bg">
+                            <source media="(min-width:480px)"
+                                    data-element="categoryblock_visual_1"
+                                    data-bind="attr: { srcset: data.categoryblock_visual_1.attributes().src, src: data.categoryblock_visual_1.attributes().src, alt: data.categoryblock_visual_1.attributes().alt }">
+                            <img loading="lazy" attr="data.categoryblock_visual_mobile_1.attributes">
+                        </picture>
+
+                        <span if="data.badge_text_1.html"
+                              class="g-badge" data-element="badge_text_1" html="data.badge_text_1.html"></span>
+                        <h3 if="data.categoryblock_title_1.html"
+                            class="categoryblock-title" data-element="categoryblock_title_1" html="data.categoryblock_title_1.html"></h3>
+                    </a>
+                </div>
+                <div class="categoryblock-section section-2 swiper-slide">
+                    <a class="image-wrapper" data-bind="attr: { href: data.category_2_url.html() ? data.category_2_url.html() : '/' + data.category_2.html() }">
+                        <div class="hidden" data-element="category_2" html="data.category_2.html"></div>
+                        <div class="hidden" data-element="category_2_url" html="data.category_2_url.html"></div>
+                        <picture if="data.categoryblock_visual_2.attributes().src" class="categoryblock-bg">
+                            <source media="(min-width:480px)"
+                                    data-element="categoryblock_visual_2"
+                                    data-bind="attr: { srcset: data.categoryblock_visual_2.attributes().src, src: data.categoryblock_visual_2.attributes().src, alt: data.categoryblock_visual_2.attributes().alt }">
+                            <img loading="lazy" attr="data.categoryblock_visual_mobile_2.attributes">
+                        </picture>
+
+                        <span if="data.badge_text_2.html"
+                              class="g-badge" data-element="badge_text_2" html="data.badge_text_2.html"></span>
+                        <h3 if="data.categoryblock_title_2.html"
+                            class="categoryblock-title" data-element="categoryblock_title_2" html="data.categoryblock_title_2.html"></h3>
+                    </a>
+                </div>
+                <div class="categoryblock-section section-3 swiper-slide">
+                    <a class="image-wrapper" data-bind="attr: { href: data.category_3_url.html() ? data.category_3_url.html() : '/' + data.category_3.html() }">
+                        <div class="hidden" data-element="category_3" html="data.category_3.html"></div>
+                        <div class="hidden" data-element="category_3_url" html="data.category_3_url.html"></div>
+                        <picture if="data.categoryblock_visual_3.attributes().src" class="categoryblock-bg">
+                            <source media="(min-width:480px)"
+                                    data-element="categoryblock_visual_3"
+                                    data-bind="attr: { srcset: data.categoryblock_visual_3.attributes().src, src: data.categoryblock_visual_3.attributes().src, alt: data.categoryblock_visual_3.attributes().alt }">
+                            <img loading="lazy" attr="data.categoryblock_visual_mobile_3.attributes">
+                        </picture>
+
+                        <span if="data.badge_text_3.html"
+                              class="g-badge" data-element="badge_text_3" html="data.badge_text_3.html"></span>
+                        <h3 if="data.categoryblock_title_3.html"
+                            class="categoryblock-title" data-element="categoryblock_title_3" html="data.categoryblock_title_3.html"></h3>
+                    </a>
+                </div>
+                <div if="data.categoryblock_title_4.html" class="categoryblock-section section-4 swiper-slide">
+                    <a class="image-wrapper" data-bind="attr: { href: data.category_4_url.html() ? data.category_4_url.html() : '/' + data.category_4.html() }">
+                        <div class="hidden" data-element="category_4" html="data.category_4.html"></div>
+                        <div class="hidden" data-element="category_4_url" html="data.category_4_url.html"></div>
+                        <picture if="data.categoryblock_visual_4.attributes().src" class="categoryblock-bg">
+                            <source media="(min-width:480px)"
+                                    data-element="categoryblock_visual_4"
+                                    data-bind="attr: { srcset: data.categoryblock_visual_4.attributes().src, src: data.categoryblock_visual_4.attributes().src, alt: data.categoryblock_visual_4.attributes().alt }">
+                            <img loading="lazy" attr="data.categoryblock_visual_mobile_4.attributes">
+                        </picture>
+
+                        <span if="data.badge_text_4.html"
+                              class="g-badge" data-element="badge_text_4" html="data.badge_text_4.html"></span>
+                        <h3 if="data.categoryblock_title_4.html"
+                            class="categoryblock-title" data-element="categoryblock_title_4" html="data.categoryblock_title_4.html"></h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,90 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
+    <type name="pointeger_product_slider"
+          label="Product Slider"
+          menu_section="jj_components"
+          component="Magento_PageBuilder/js/content-type"
+          preview_component="Pointeger_Components/js/content-type/product-slider/preview"
+          form="pagebuilder_product_slider_form"
+          sortOrder="20"
+          translate="label">
+        <children default_policy="deny"/>
+        <appearances>
+            <appearance name="default"
+                        default="true"
+                        preview_template="Pointeger_Components/content-type/product-slider/default/preview"
+                        master_template="Pointeger_Components/content-type/product-slider/default/master"
+                        reader="Magento_PageBuilder/js/master-format/read/configurable">
+                <form>pagebuilder_product_slider_form</form>
+                <elements>
+                    <element name="main">
+                        <style name="text_align" source="text_align"/>
+                        <style converter="Magento_PageBuilder/js/converter/style/border-style" name="border" source="border_style"/>
+                        <style converter="Magento_PageBuilder/js/converter/style/color" name="border_color" source="border_color"/>
+                        <style converter="Magento_PageBuilder/js/converter/style/border-width" name="border_width" source="border_width"/>
+                        <style converter="Magento_PageBuilder/js/converter/style/remove-px" name="border_radius" source="border_radius"/>
+                        <style name="display" source="display" converter="Magento_PageBuilder/js/converter/style/display" preview_converter="Magento_PageBuilder/js/converter/style/preview/display"/>
+                        <style name="margins" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/margins" converter="Magento_PageBuilder/js/converter/style/margins"/>
+                        <style name="padding" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/paddings" converter="Magento_PageBuilder/js/converter/style/paddings"/>
+                        <attribute name="name" source="data-content-type"/>
+                        <attribute name="appearance" source="data-appearance"/>
+                        <attribute name="title" source="data-title"/>
+                        <attribute name="is_infinite" source="data-infinite-loop"/>
+                        <attribute name="show_arrows" source="data-show-arrows"/>
+                        <attribute name="show_dots" source="data-show-dots"/>
+                        <attribute name="button_text" source="data-button-text"/>
+                        <attribute name="button_link" source="data-button-link"/>
+                        <attribute name="jj_styling_product_slider" source="data-jj-styling-product-slider"/>
+                        <attribute name="filter_menu_enabled" source="data-filter-menu-enabled"/>
+                        <attribute name="button_type" source="data-button-type"/>
+
+                        <attribute name="filter_label_1" source="data-filter-label-1"/>
+
+                        <attribute name="filter_label_2" source="data-filter-label-2"/>
+                        <attribute name="filter_button_label_2" source="data-filter-button-label-2"/>
+                        <attribute name="filter_button_link_2" source="data-filter-button-link-2"/>
+                        <attribute name="condition_option_filter_2" source="data-condition-option-filter-2"/>
+                        <attribute name="category_ids_filter_2" source="data-category-ids-filter-2"/>
+                        <attribute name="sku_filter_2" source="data-sku-filter-2"/>
+                        <attribute name="sort_order_filter_2" source="data-sort-order-filter-2"/>
+
+                        <attribute name="filter_label_3" source="data-filter-label-3"/>
+                        <attribute name="filter_button_label_3" source="data-filter-button-label-3"/>
+                        <attribute name="filter_button_link_3" source="data-filter-button-link-3"/>
+                        <attribute name="condition_option_filter_3" source="data-condition-option-filter-3"/>
+                        <attribute name="category_ids_filter_3" source="data-category-ids-filter-3"/>
+                        <attribute name="sku_filter_3" source="data-sku-filter-3"/>
+                        <attribute name="sort_order_filter_3" source="data-sort-order-filter-3"/>
+
+                        <attribute name="filter_label_4" source="data-filter-label-4"/>
+                        <attribute name="filter_button_label_4" source="data-filter-button-label-4"/>
+                        <attribute name="filter_button_link_4" source="data-filter-button-link-4"/>
+                        <attribute name="condition_option_filter_4" source="data-condition-option-filter-4"/>
+                        <attribute name="category_ids_filter_4" source="data-category-ids-filter-4"/>
+                        <attribute name="sku_filter_4" source="data-sku-filter-4"/>
+                        <attribute name="sort_order_filter_4" source="data-sort-order-filter-4"/>
+
+                        <attribute name="filter_label_5" source="data-filter-label-5"/>
+                        <attribute name="filter_button_label_5" source="data-filter-button-label-5"/>
+                        <attribute name="filter_button_link_5" source="data-filter-button-link-5"/>
+                        <attribute name="condition_option_filter_5" source="data-condition-option-filter-5"/>
+                        <attribute name="category_ids_filter_5" source="data-category-ids-filter-5"/>
+                        <attribute name="sku_filter_5" source="data-sku-filter-5"/>
+                        <attribute name="sort_order_filter_5" source="data-sort-order-filter-5"/>
+
+                        <static_attribute source="data-center-padding" value="90px"/>
+                        <html name="html" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/store-id"/>
+                        <css name="css_classes"/>
+                    </element>
+                </elements>
+                <converters>
+                    <converter component="Pointeger_Components/js/content-type/product-slider/mass-converter/slider-widget-directive" name="widget_directive">
+                        <config>
+                            <item name="html_variable" value="html"/>
+                        </config>
+                    </converter>
+                </converters>
+            </appearance>
+        </appearances>
+    </type>
+</config>

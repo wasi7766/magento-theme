@@ -1,0 +1,149 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
+    <type name="pointeger_image_text"
+          label="Image-Text (Old)"
+          menu_section="jj_components"
+          component="Magento_PageBuilder/js/content-type"
+          preview_component="Pointeger_Components/js/content-type/image-text/preview"
+          master_component="Magento_PageBuilder/js/content-type/master"
+          form="pagebuilder_image_text_form"
+          sortOrder="22"
+          translate="label">
+        <children default_policy="deny"/>
+        <appearances>
+            <appearance name="default"
+                        default="true"
+                        preview_template="Pointeger_Components/content-type/image-text/default/preview"
+                        master_template="Pointeger_Components/content-type/image-text/default/master"
+                        reader="Magento_PageBuilder/js/master-format/read/configurable">
+                <elements>
+                    <element name="main">
+                        <style name="text_align" source="text_align"/>
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="background_color" source="background_color"/>
+                        <style name="background_image" source="background_image" converter="Magento_PageBuilder/js/converter/style/background-image" preview_converter="Magento_PageBuilder/js/converter/style/preview/background-image"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <style name="margins" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/margins" converter="Magento_PageBuilder/js/converter/style/margins"/>
+                        <style name="padding" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/paddings" converter="Magento_PageBuilder/js/converter/style/paddings"/>
+                        <style name="display" source="display" converter="Magento_PageBuilder/js/converter/style/display" preview_converter="Magento_PageBuilder/js/converter/style/preview/display"/>
+                        <attribute name="name" source="data-content-type"/>
+                        <attribute name="appearance" source="data-appearance"/>
+                        <attribute name="jj_styling_image_text" source="data-jj-styling-image-text"/>
+                        <css name="css_classes"/>
+                    </element>
+                    <element name="main_title">
+                        <style name="text_align" source="text_align"/>
+                        <html name="main_title" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="container">
+                        <style name="text_align" source="text_align"/>
+                        <style name="background_color_container" source="background-color"/>
+                        <css name="container_css"/>
+                    </element>
+                    <element name="logo_image_1">
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <static_style source="max-width" value="100%"/>
+                        <static_style source="height" value="auto"/>
+                        <attribute name="logo_image_1" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_1" source="alt"/>
+                    </element>
+                    <element name="image_text_video_1">
+                        <style name="text_align" source="text_align"/>
+                        <attribute name="image_text_video_1" source="src"/>
+                    </element>
+                    <element name="image_link_1">
+                        <attribute name="image_link_1" source="href"/>
+                    </element>
+                    <element name="title_1">
+                        <style name="text_align" source="text_align"/>
+                        <html name="title_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="description_1">
+                        <style name="text_align" source="text_align"/>
+                        <html name="description_1" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="logo_image_2">
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <static_style source="max-width" value="100%"/>
+                        <static_style source="height" value="auto"/>
+                        <attribute name="logo_image_2" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_2" source="alt"/>
+                    </element>
+                    <element name="image_text_video_2">
+                        <style name="text_align" source="text_align"/>
+                        <attribute name="image_text_video_2" source="src"/>
+                    </element>
+                    <element name="image_link_2">
+                        <attribute name="image_link_2" source="href"/>
+                    </element>
+                    <element name="title_2">
+                        <style name="text_align" source="text_align"/>
+                        <html name="title_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="description_2">
+                        <style name="text_align" source="text_align"/>
+                        <html name="description_2" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="logo_image_3">
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <static_style source="max-width" value="100%"/>
+                        <static_style source="height" value="auto"/>
+                        <attribute name="logo_image_3" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_3" source="alt"/>
+                    </element>
+                    <element name="image_text_video_3">
+                        <style name="text_align" source="text_align"/>
+                        <attribute name="image_text_video_3" source="src"/>
+                    </element>
+                    <element name="image_link_3">
+                        <attribute name="image_link_3" source="href"/>
+                    </element>
+                    <element name="title_3">
+                        <style name="text_align" source="text_align"/>
+                        <html name="title_3" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="description_3">
+                        <style name="text_align" source="text_align"/>
+                        <html name="description_3" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="logo_image_4">
+                        <style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+                        <style name="border_color" source="border_color"/>
+                        <style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+                        <style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+                        <static_style source="max-width" value="100%"/>
+                        <static_style source="height" value="auto"/>
+                        <attribute name="logo_image_4" source="src" converter="Magento_PageBuilder/js/converter/attribute/src" preview_converter="Magento_PageBuilder/js/converter/attribute/preview/src"/>
+                        <attribute name="alt_4" source="alt"/>
+                    </element>
+                    <element name="image_text_video_4">
+                        <style name="text_align" source="text_align"/>
+                        <attribute name="image_text_video_4" source="src"/>
+                    </element>
+                    <element name="image_link_4">
+                        <attribute name="image_link_4" source="href"/>
+                    </element>
+                    <element name="title_4">
+                        <style name="text_align" source="text_align"/>
+                        <html name="title_4" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                    <element name="description_4">
+                        <style name="text_align" source="text_align"/>
+                        <html name="description_4" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+                    </element>
+                </elements>
+            </appearance>
+        </appearances>
+    </type>
+</config>

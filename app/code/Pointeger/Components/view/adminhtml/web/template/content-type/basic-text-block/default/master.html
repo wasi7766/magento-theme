@@ -1,0 +1,23 @@
+<!-- master.html -->
+<div attr="data.main.attributes" ko-style="data.main.style" css="data.main.css" class="h-full px-4 md:px-6">
+    <div class="basic-text-block-wrapper max-w-screen-3xl mx-auto h-full w-full py-12 px-4 md:px-6 flex flex-col justify-center items-center bg-gray-100 gap-8 md:gap-12"
+         data-content="true">
+        <div if="data.title_text.html"
+             class="basic-text-block-title-container">
+            <h2 class="basic-text-block-title uppercase text-primary text-pagebuilder-hero-s text-center break-words"
+                data-element="title_text"
+                html="data.title_text.html"></h2>
+        </div>
+        <div class="basic-text-block-paragraph-container max-w-full md:max-w-158">
+            <p class="basic-text-block-paragraph text-pagebuilder-body-s md:text-pagebuilder-body-l whitespace-break-spaces text-center"
+               data-element="paragraph_text"
+               html="data.paragraph_text.html"></p>
+        </div>
+        <div class="basic-text-block-button-container" if="data.button_data.html">
+            <a data-element="button_data"
+               html="data.button_data.html"
+               css="data.button_data.css"
+               attr="data.button_data.attributes"></a>
+        </div>
+    </div>
+</div>
