@@ -398,6 +398,7 @@ return [
         'PayPal_BraintreeReward' => 1,
         'Pointeger_Components' => 1,
         'Pointeger_ComponentsCompatibility' => 1,
+        'Swissup_Ajaxpro' => 1,
         'Swissup_Breeze' => 1,
         'Swissup_BreezeAmastyShopby' => 1,
         'Swissup_BreezeIntegrations' => 1,
