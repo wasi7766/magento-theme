@@ -386,7 +386,9 @@ return [
         'PayPal_BraintreeReward' => 1,
         'Swissup_Breeze' => 1,
         'Swissup_BreezeIntegrations' => 1,
+        'Swissup_Core' => 1,
         'Swissup_Marketplace' => 1,
+        'Swissup_Navigationpro' => 1,
         'Swissup_Rtl' => 1
     ]
 ];
