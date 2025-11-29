@@ -1,0 +1,674 @@
+//
+// Layer Navigation / Filter Sidebar Styles
+// _____________________________________________
+
+& when (@media-common = true) {
+    #html-body{
+        .page-wrapper{
+            .page-main{
+                .columns{
+                    .sidebar {
+                        .block.filter {
+                            background: @color-white;
+                            padding: 0;
+                            margin-bottom: 2rem;
+
+                            .block-title {
+                                padding: 0 0 1.5rem 0;
+                                margin-bottom: 1.5rem;
+                                border: none;
+                                border-bottom: 1px solid @color-gray80;
+
+                                strong {
+                                    font-size: 1.8rem;
+                                    font-weight: 600;
+                                    color: @color-gray20;
+                                    text-transform: uppercase;
+                                    letter-spacing: 1px;
+                                }
+                            }
+
+                            .block-content {
+                                .block-subtitle {
+                                    display: none;
+                                }
+
+                                .filter-options {
+                                    .filter-options-item {
+                                        border-bottom: 1px solid @color-gray80;
+                                        padding: 1.5rem 0;
+                                        margin: 0;
+
+                                        &:last-child {
+                                            border-bottom: none;
+                                        }
+
+                                        .filter-options-title {
+                                            font-size: 1.4rem;
+                                            font-weight: 500;
+                                            color: @color-gray20;
+                                            padding: 0;
+                                            margin-bottom: 1rem;
+                                            cursor: pointer;
+                                            position: relative;
+                                            transition: color 0.3s ease;
+
+                                            &:hover {
+                                                color: @theme__color__primary;
+                                            }
+
+                                            &::after {
+                                                content: '\e622';
+                                                font-family: 'KL Icons';
+                                                position: absolute;
+                                                right: 0;
+                                                top: 50%;
+                                                transform: translateY(-50%);
+                                                font-size: 1rem;
+                                                transition: transform 0.3s ease;
+                                                color: @color-gray60;
+                                            }
+
+                                            &[aria-expanded="true"] {
+                                                &::after {
+                                                    transform: translateY(-50%) rotate(180deg);
+                                                }
+                                            }
+                                        }
+
+                                        .filter-options-content {
+                                            padding-top: 0.5rem;
+
+                                            form{
+                                                ol{
+                                                    &.items{
+                                                        .item{
+                                                          a{
+                                                            display: flex;
+                                                            align-items: center;
+                                                            justify-content: space-between;
+                                                            width: 100%;
+                                                          }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+
+
+                                            // Category Filter
+                                            .am-filter-items-category_ids {
+                                                .item {
+                                                    margin-bottom: 0.5rem;
+
+                                                    &:last-child {
+                                                        margin-bottom: 0;
+                                                    }
+
+                                                    a {
+                                                        display: flex;
+                                                        justify-content: space-between;
+                                                        align-items: center;
+                                                        padding: 0.5rem 0;
+                                                        color: @color-gray40;
+                                                        text-decoration: none;
+                                                        transition: all 0.3s ease;
+
+                                                        &:hover {
+                                                            color: @theme__color__primary;
+                                                        }
+
+                                                        .label {
+                                                            font-size: 1.3rem;
+                                                            font-weight: 400;
+                                                        }
+
+                                                        .count {
+                                                            font-size: 1.3rem;
+                                                            color: @color-gray60;
+                                                        }
+                                                    }
+
+                                                    &.active,
+                                                    &.-active {
+                                                        a {
+                                                            color: @theme__color__primary;
+                                                            font-weight: 500;
+
+                                                            .count {
+                                                                color: @theme__color__primary;
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            // Range Filters (Climate, Material, etc.)
+                                            .am-filter-items {
+                                                .item {
+                                                    margin-bottom: 0.5rem;
+
+                                                    &:last-child {
+                                                        margin-bottom: 0;
+                                                    }
+
+                                                    a {
+                                                        display: flex;
+                                                        justify-content: space-between;
+                                                        align-items: center;
+                                                        padding: 0.5rem 0;
+                                                        color: @color-gray40;
+                                                        text-decoration: none;
+                                                        transition: all 0.3s ease;
+
+                                                        &:hover {
+                                                            color: @theme__color__primary;
+                                                        }
+
+                                                        .label {
+                                                            font-size: 1.3rem;
+                                                            font-weight: 400;
+                                                        }
+
+                                                        .count {
+                                                            font-size: 1.3rem;
+                                                            color: @color-gray60;
+                                                        }
+                                                    }
+
+                                                    input[type="radio"]:checked + a,
+                                                    &.-active a {
+                                                        color: @theme__color__primary;
+                                                        font-weight: 500;
+
+                                                        .count {
+                                                            color: @theme__color__primary;
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            // Color Swatch Filter
+                                            .am-filter-items-color {
+                                                display: flex;
+                                                flex-wrap: wrap;
+                                                gap: 0.75rem;
+                                                padding-top: 0.5rem;
+
+                                                .am-swatch-wrapper {
+                                                    .am-swatch-link {
+                                                        display: block;
+                                                        border-radius: 50%;
+                                                        overflow: hidden;
+                                                        border: 2px solid @color-gray80;
+                                                        transition: all 0.3s ease;
+
+                                                        &:hover {
+                                                            border-color: @theme__color__primary;
+                                                            transform: scale(1.1);
+                                                        }
+
+                                                        .swatch-option {
+                                                            width: 3.2rem;
+                                                            height: 3.2rem;
+                                                            border-radius: 50%;
+                                                            border: none;
+                                                        }
+                                                    }
+
+                                                    input[type="radio"]:checked + .am-swatch-link {
+                                                        border-color: @theme__color__primary;
+                                                        box-shadow: 0 0 0 2px fade(@theme__color__primary, 20%);
+                                                    }
+                                                }
+                                            }
+
+                                            // Price Slider
+                                            .amshopby-slider-wrapper {
+                                                padding: 1rem 0;
+
+                                                .amshopby-slider-container {
+                                                    .amshopby-slider-display {
+                                                        text-align: center;
+                                                        font-size: 1.5rem;
+                                                        font-weight: 600;
+                                                        color: @color-gray20;
+                                                        margin-top: 1rem;
+                                                        padding: 0.75rem;
+                                                        background: @color-gray94;
+                                                        border-radius: 0;
+                                                    }
+
+                                                    range-slider {
+                                                        margin: 1.5rem 0;
+
+                                                        .range {
+                                                            &::-webkit-slider-thumb {
+                                                                background: @theme__color__primary;
+                                                                border: 2px solid @color-white;
+                                                                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+                                                            }
+
+                                                            &::-moz-range-thumb {
+                                                                background: @theme__color__primary;
+                                                                border: 2px solid @color-white;
+                                                                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+                                                            }
+                                                        }
+
+                                                        .filler {
+                                                            background: @theme__color__primary;
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                        // Collapsible State
+                        .block.filter[data-collapsible="true"] {
+                            .block-title {
+                                cursor: pointer;
+                                position: relative;
+                                padding-right: 3rem;
+
+                                &::after {
+                                    content: '\e622';
+                                    font-family: 'KL Icons';
+                                    position: absolute;
+                                    right: 0;
+                                    top: 50%;
+                                    transform: translateY(-50%);
+                                    font-size: 1.4rem;
+                                    transition: transform 0.3s ease;
+                                    color: @color-gray60;
+                                }
+
+                                &[aria-expanded="true"] {
+                                    &::after {
+                                        transform: translateY(-50%) rotate(180deg);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // Toolbar Styles
+    .toolbar {
+        &.toolbar-products {
+            padding: 1.5rem 0;
+            border-top: 1px solid @color-gray80;
+            border-bottom: 1px solid @color-gray80;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+
+            .modes {
+                display: flex;
+                gap: 0.5rem;
+                align-items: center;
+
+                .modes-label {
+                    display: none;
+                }
+
+                .modes-mode {
+                    width: 4rem;
+                    height: 4rem;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border: 1px solid @color-gray80;
+                    background: @color-white;
+                    color: @color-gray40;
+                    text-decoration: none;
+                    transition: all 0.3s ease;
+
+                    &:hover {
+                        border-color: @theme__color__primary;
+                        color: @theme__color__primary;
+                    }
+
+                    &.active {
+                        background: @color-gray20;
+                        border-color: @color-gray20;
+                        color: @color-white;
+                    }
+
+                    span {
+                        display: none;
+                    }
+
+                    &::before {
+                        font-family: 'KL Icons';
+                        font-size: 1.8rem;
+                    }
+
+                    &.mode-grid::before {
+                        content: '\e603';
+                    }
+
+                    &.mode-list::before {
+                        content: '\e604';
+                    }
+                }
+            }
+
+            .toolbar-amount {
+                font-size: 1.4rem;
+                color: @color-gray40;
+                margin: 0;
+            }
+
+            .toolbar-sorter {
+                display: flex;
+                align-items: center;
+                gap: 0.75rem;
+
+                .sorter-label {
+                    font-size: 1.4rem;
+                    font-weight: 400;
+                    color: @color-gray40;
+                }
+
+                .sorter-options {
+                    padding: 0.75rem 3rem 0.75rem 1rem;
+                    border: 1px solid @color-gray80;
+                    border-radius: 0;
+                    font-size: 1.4rem;
+                    background: @color-white;
+                    appearance: none;
+                    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+                    background-repeat: no-repeat;
+                    background-position: right 1rem center;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+
+                    &:hover {
+                        border-color: @theme__color__primary;
+                    }
+                }
+
+                .sorter-action {
+                    margin-left: 0;
+                    width: 4rem;
+                    height: 4rem;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border: 1px solid @color-gray80;
+                    background: @color-white;
+                    color: @color-gray40;
+                    text-decoration: none;
+                    transition: all 0.3s ease;
+
+                    &:hover {
+                        border-color: @theme__color__primary;
+                        color: @theme__color__primary;
+                    }
+
+                    span {
+                        display: none;
+                    }
+
+                    &::before {
+                        font-family: 'KL Icons';
+                        font-size: 1.8rem;
+                        content: '\e605';
+                    }
+
+                    &.sort-asc::before {
+                        content: '\e606';
+                    }
+                }
+            }
+
+            .field.limiter {
+                display: flex;
+                align-items: center;
+                gap: 0.75rem;
+
+                .label {
+                    font-size: 1.4rem;
+                    font-weight: 400;
+                    color: @color-gray40;
+                }
+
+                .limiter-options {
+                    padding: 0.75rem 3rem 0.75rem 1rem;
+                    border: 1px solid @color-gray80;
+                    border-radius: 0;
+                    font-size: 1.4rem;
+                    background: @color-white;
+                    appearance: none;
+                    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+                    background-repeat: no-repeat;
+                    background-position: right 1rem center;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+
+                    &:hover {
+                        border-color: @theme__color__primary;
+                    }
+                }
+
+                .limiter-text {
+                    font-size: 1.4rem;
+                    color: @color-gray40;
+                }
+            }
+        }
+    }
+}
+
+//
+// Responsive Styles
+// _____________________________________________
+
+.media-width(@extremum, @break) when (@extremum = 'max') and (@break = @screen__m) {
+    .sidebar {
+        .block.filter {
+            margin-bottom: 1.5rem;
+
+            .block-title {
+                margin-bottom: 1rem;
+
+                strong {
+                    font-size: 1.6rem;
+                }
+            }
+
+            .block-content {
+                .filter-options {
+                    .filter-options-item {
+                        padding: 1rem 0;
+
+                        .filter-options-title {
+                            font-size: 1.3rem;
+                        }
+
+                        .filter-options-content {
+                            .am-filter-items,
+                            .am-filter-items-category_ids {
+                                .item {
+                                    a {
+                                        padding: 0.4rem 0;
+
+                                        .label {
+                                            font-size: 1.2rem;
+                                        }
+
+                                        .count {
+                                            font-size: 1.2rem;
+                                        }
+                                    }
+                                }
+                            }
+
+                            .am-filter-items-color {
+                                gap: 0.5rem;
+
+                                .am-swatch-wrapper {
+                                    .am-swatch-link {
+                                        .swatch-option {
+                                            width: 2.8rem;
+                                            height: 2.8rem;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .toolbar {
+        &.toolbar-products {
+            padding: 1rem 0;
+            flex-direction: column;
+            align-items: flex-start;
+
+            .modes {
+                .modes-mode {
+                    width: 3.5rem;
+                    height: 3.5rem;
+                }
+            }
+
+            .toolbar-amount {
+                font-size: 1.3rem;
+            }
+
+            .toolbar-sorter {
+                .sorter-options {
+                    padding: 0.625rem 2.5rem 0.625rem 0.875rem;
+                    font-size: 1.3rem;
+                }
+
+                .sorter-action {
+                    width: 3.5rem;
+                    height: 3.5rem;
+                }
+            }
+
+            .field.limiter {
+                .limiter-options {
+                    padding: 0.625rem 2.5rem 0.625rem 0.875rem;
+                    font-size: 1.3rem;
+                }
+            }
+        }
+    }
+}
+
+.media-width(@extremum, @break) when (@extremum = 'max') and (@break = @screen__s) {
+    .sidebar {
+        .block.filter {
+            margin-bottom: 1rem;
+
+            .block-title {
+                strong {
+                    font-size: 1.4rem;
+                }
+            }
+
+            .block-content {
+                .filter-options {
+                    .filter-options-item {
+                        padding: 0.875rem 0;
+
+                        .filter-options-title {
+                            font-size: 1.2rem;
+                        }
+
+                        .filter-options-content {
+                            .am-filter-items,
+                            .am-filter-items-category_ids {
+                                .item {
+                                    a {
+                                        padding: 0.375rem 0;
+
+                                        .label {
+                                            font-size: 1.1rem;
+                                        }
+                                    }
+                                }
+                            }
+
+                            .am-filter-items-color {
+                                .am-swatch-wrapper {
+                                    .am-swatch-link {
+                                        .swatch-option {
+                                            width: 2.5rem;
+                                            height: 2.5rem;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .toolbar {
+        &.toolbar-products {
+            padding: 0.875rem 0;
+
+            .modes {
+                .modes-mode {
+                    width: 3rem;
+                    height: 3rem;
+                }
+            }
+
+            .toolbar-amount {
+                font-size: 1.2rem;
+            }
+
+            .toolbar-sorter {
+                .sorter-label {
+                    display: none;
+                }
+
+                .sorter-options {
+                    padding: 0.5rem 2rem 0.5rem 0.75rem;
+                    font-size: 1.2rem;
+                }
+
+                .sorter-action {
+                    width: 3rem;
+                    height: 3rem;
+                }
+            }
+
+            .field.limiter {
+                .label {
+                    display: none;
+                }
+
+                .limiter-text {
+                    display: none;
+                }
+
+                .limiter-options {
+                    padding: 0.5rem 2rem 0.5rem 0.75rem;
+                    font-size: 1.2rem;
+                }
+            }
+        }
+    }
+}

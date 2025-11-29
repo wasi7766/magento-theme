@@ -11,10 +11,10 @@ if ($block->isEnabled()): ?>
     <script>
         require([
             'jquery',
-            'mixins!amScrollScript'
+            'amScrollScript'
         ], function ($) {
             var bodyElem = $('body');
-            if ($.data(bodyElem[0], 'mage-amScrollScript')) {
+            if (bodyElem.data('mage-amScrollScript')) {
                 bodyElem.amScrollScript('initialize');
             } else {
                 bodyElem.amScrollScript(<?= /** @noEscape */ $block->getConfig(); ?>);
@@ -22,3 +22,4 @@ if ($block->isEnabled()): ?>
         });
     </script>
 <?php endif; ?>
+

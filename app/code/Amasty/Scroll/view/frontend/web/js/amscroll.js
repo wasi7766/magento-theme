@@ -80,18 +80,16 @@ define([
 
         _initNodes: function () {
             this.loadButtonElement = $('<button>', {
-                class: 'primary ' + this.classes.loadButton,
                 style: this.options['loadNextStyle']
-            });
+            }).addClass('primary ' + this.classes.loadButton);
 
             this.loadButtonTextElement = $('<span>', {
                 class: this.classes.text
             });
 
             this.loaderImage = $('<img>', {
-                class: this.classes.loadingIcon,
                 src: this.options['loadingImage']
-            });
+            }).addClass(this.classes.loadingIcon + ' ' + this.classes.animate);
 
             this.bodyElement = $('body');
             this.windowElement = $(window);
@@ -647,18 +645,20 @@ define([
             var elementSelector = '.' + this.classes.loadingBlock,
                 pageNumberSelector = '.' + this.classes.pageNumber,
                 productContainer = this.options['product_container'],
-                lastSelector = '.amscroll-page:last ~ ' + elementSelector,
+                clonedImage = this.loaderImage.clone().addClass(this.classes.loadingIcon + ' ' + this.classes.animate),
                 loadingElement = $('<div>', {
                     class: this.classes.loadingBlock,
-                    html: this.loaderImage.clone()
+                    html: clonedImage
                 }),
-                element;
+                element,
+                lastPageElement = $('.amscroll-page').last(),
+                lastPageLoadingBlock = lastPageElement.length ? lastPageElement.nextAll(elementSelector).first() : $();
 
             this.imgToSvg(loadingElement.find('.' + this.classes.loadingIcon));
 
-            if ('after' === position && $(lastSelector).length === 0) {
+            if ('after' === position && lastPageLoadingBlock.length === 0) {
                 $(productContainer).last().after(loadingElement);
-            } else if ($(elementSelector).not(lastSelector).length === 0) {
+            } else if ($(elementSelector).not(lastPageLoadingBlock).length === 0) {
                 element = $(pageNumberSelector + ', ' + productContainer).first();
 
                 element.before(loadingElement);
@@ -698,8 +698,11 @@ define([
 
             textElement.text(this.options['loading' + position + 'TextButton']);
 
+            var clonedLoaderImage = this.loaderImage.clone().addClass(this.classes.loadingIcon + ' ' + this.classes.animate);
+            
             buttonElement
-                .prepend(this.loaderImage.clone())
+                .addClass('primary ' + this.classes.loadButton)
+                .prepend(clonedLoaderImage)
                 .append(textElement)
                 .css({'color': color, 'borderColor': color})
                 .attr('amscroll_type', position)
@@ -734,14 +737,30 @@ define([
         },
 
         imgToSvg: function (element) {
-            var image = $(element),
-                imgId = image.attr('id'),
+            var image = $(element);
+            
+            // Check if element exists and has src attribute
+            if (!image.length || !image.attr('src')) {
+                return;
+            }
+            
+            var imgId = image.attr('id'),
                 imgClass = image.attr('class'),
                 imgUrl = image.attr('src'),
-                classList = [imgClass, this.classes.animate],
+                classList = [],
                 svgElement;
 
-            if (imgUrl.match(/.*\.svg$/)) {
+            // Build class list properly
+            if (imgClass && typeof imgClass === 'string') {
+                classList = imgClass.split(' ').filter(function(cls) { return cls.length > 0; });
+            }
+            // Add animate class if not already present
+            if (classList.indexOf(this.classes.animate) === -1) {
+                classList.push(this.classes.animate);
+            }
+
+            // Check if imgUrl exists and is a string before calling .match()
+            if (imgUrl && typeof imgUrl === 'string' && imgUrl.match(/.*\.svg$/)) {
                 image.hide();
 
                 $.get(imgUrl, function (data) {
@@ -749,11 +768,11 @@ define([
 
                     this.setSvgColor(svgElement);
 
-                    if (typeof imgId !== 'undefined') {
+                    if (typeof imgId !== 'undefined' && imgId) {
                         svgElement = svgElement.attr('id', imgId);
                     }
 
-                    if (typeof imgClass !== 'undefined') {
+                    if (classList.length > 0) {
                         svgElement = svgElement.attr('class', classList.join(' '));
                     }
 
