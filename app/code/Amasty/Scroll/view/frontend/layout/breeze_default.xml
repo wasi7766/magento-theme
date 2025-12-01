@@ -9,10 +9,12 @@
                         <item name="items" xsi:type="array">
                             <item name="amScrollScript" xsi:type="array">
                                 <item name="path" xsi:type="string">Amasty_Scroll/js/amscroll</item>
+                                <item name="autoload" xsi:type="boolean">true</item>
                             </item>
-                            <item name="Amasty_Base/js/http_build_query" xsi:type="array">
-                                <item name="path" xsi:type="string">Amasty_Base/js/http_build_query</item>
-                            </item>
+<!--                            <item name="Amasty_Base/js/http_build_query" xsi:type="array">-->
+<!--                                <item name="path" xsi:type="string">Amasty_Base/js/http_build_query</item>-->
+<!--                                <item name="autoload" xsi:type="boolean">true</item>-->
+<!--                            </item>-->
                         </item>
                     </item>
                 </argument>
